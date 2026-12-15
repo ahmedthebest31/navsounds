@@ -20,13 +20,17 @@ def get_output_device() -> str:
 			return "Microsoft Sound Mapper"
 
 
+_FEED_CHUNK_BYTES = 2 * 2 * 48000 // 20  # 50 ms of canonical stereo 16-bit 48 kHz audio
+
+
 class SoundWorker(threading.Thread):
 	"""Plays queued sound effects serially, off the main thread.
 
 	The worker keeps only the most recent request so a burst of navigation
-	events never backlogs audio. Termination is race-free: the stop event is
-	checked after every dequeue, so the thread always exits even when a
-	pending task occupies the bounded queue.
+	events never backlogs audio. Audio is fed in 50 ms chunks so a newer
+	request interrupts playback promptly instead of waiting for WavePlayer.feed
+	to accept a whole file. Termination is race-free: the stop event is
+	checked after every dequeue and between chunks.
 	"""
 
 	def __init__(self, manager):
@@ -64,15 +68,29 @@ class SoundWorker(threading.Thread):
 			self.join(timeout)
 
 	def run(self) -> None:
-		while True:
+		while not self._stop_event.is_set():
 			task = self.queue.get()
-			if task is None or self._stop_event.is_set():
+			if task is None:
 				break
 
-			player, data = task
 			try:
+				player, data = task
 				player.stop()
-				player.feed(data)
+				offset = 0
+				while offset < len(data) and not self._stop_event.is_set():
+					try:
+						newer = self.queue.get_nowait()
+					except queue.Empty:
+						pass
+					else:
+						if newer is None:
+							return
+						player, data = newer
+						player.stop()
+						offset = 0
+						continue
+					player.feed(data[offset : offset + _FEED_CHUNK_BYTES])
+					offset += _FEED_CHUNK_BYTES
 			except Exception as error:
 				log.error("Playback error: %s", str(error))
 
@@ -293,7 +311,7 @@ class MultiPlayerManager:
 		self.cache.clear()
 
 	def terminate(self) -> None:
-		self.clear_all()
 		self.worker.stop()
+		self.clear_all()
 		if self._loader is not None and self._loader.is_alive():
 			self._loader.join(5.0)
