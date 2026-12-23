@@ -1,6 +1,6 @@
 # Navigation Sounds
 
-[![Downloads](https://img.shields.io/github/downloads/ahmedthebest31/navsounds/total)](https://github.com/ahmedthebest31/navsounds/releases)
+[![downloads: 63k](https://img.shields.io/github/downloads/ahmedthebest31/navsounds/total)](https://github.com/ahmedthebest31/navsounds/releases)
 [![build: passing](https://github.com/ahmedthebest31/navsounds/actions/workflows/build_addon.yml/badge.svg)](https://github.com/ahmedthebest31/navsounds/actions/workflows/build_addon.yml)
 [![License: GPL v2](https://img.shields.io/badge/License-GPL%20v2-blue.svg)](https://www.gnu.org/licenses/old-licenses/gpl-2.0.html)
 [![NVDA: 2019.3+](https://img.shields.io/badge/NVDA-2019.3%2B-brightgreen.svg)](https://www.nvaccess.org/download/)
