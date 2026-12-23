@@ -37,7 +37,8 @@ permissions:
 jobs:
   submit:
     uses: ahmedthebest31/.github/.github/workflows/nvda-addon-store-submit.yml@main
-    with:
+    secrets:
       token: ${{ secrets.NVDA_STORE_TOKEN }}
+    with:
       tag: ${{ github.event.release.tag_name || inputs.tag }}
       dry_run: ${{ inputs.dry_run || false }}
