@@ -12,6 +12,10 @@ body:
         GitHub issue forms have no file picker, so please **drag the file into the text box**
         instead. GitHub uploads it and turns it into a link. The same works for the audio
         sample.
+
+        The pack stays yours. By sending it you confirm you have the right to share the sounds
+        in it, and that anyone may download it from the store and use it with the add-on; the
+        confirmations at the bottom of this form are where you say so.
   - type: input
     id: pack-name
     attributes:

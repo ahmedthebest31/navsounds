@@ -4,7 +4,8 @@ Thank you for helping improve navSounds. This guide covers development setup, th
 
 ## Development setup
 
-1. Windows with Python 3.11 or newer.
+1. Python 3.11 or newer. The tests stub NVDA out, so they run on Windows, Linux
+   or macOS, with no screen reader and no display; CI runs them on Ubuntu.
 2. Install uv (https://docs.astral.sh/uv/).
 3. Sync project tooling:
 
@@ -22,28 +23,41 @@ Continuous Integration runs lint, format check, tests, and an add-on build on ev
 
 ## Sound pack format
 
-Sound packs live under:
+A pack is a folder of `.wav` files. Packs live under one of two kinds:
 
 ```
-navsounds/globalPlugins/NavigationSounds/effects/<scheme>/<category>/
+navsounds/globalPlugins/NavigationSounds/effects/navsounds/<pack>/    navigation sounds
+navsounds/globalPlugins/NavigationSounds/effects/typingsound/<pack>/  typing sounds
 ```
 
-Each scheme has two categories:
+The folder name is the pack's name: it is what the settings window lists and
+what the add-on remembers. The folder can hold as many or as few sounds as you
+like.
 
-1. `navsounds` - navigation sounds.
-2. `typingsound` - typing sounds.
+Navigation packs name each file after the NVDA role it plays for:
 
-Navigation files are named after NVDA roles:
+- Pattern: `<role>.wav`, all lowercase, with the underscores removed.
+- `button.wav` is `controlTypes.Role.BUTTON`, `editabletext.wav` is
+  `EDITABLETEXT`, `checkmenuitem.wav` is `CHECKMENUITEM`.
+- States work the same way: `checked.wav`, `pressed.wav`, `expanded.wav`,
+  `readonly.wav`, `invalidentry.wav`. A state beats a role, so a checked
+  checkbox plays `checked.wav` if the pack has one.
+- A role or state with no file simply stays silent, so a pack can cover only
+  what it cares about. Heading levels are the same: `heading1.wav` through
+  `heading6.wav` give each level its own sound.
 
-- Pattern: `nav_<role>.wav`
-- `<role>` is the controlTypes.Role name, lowercased, without underscores.
-- Examples: `button.wav` becomes `nav_button.wav`; role HEADING1 becomes `nav_heading1.wav`.
-- Roles with no matching file simply stay silent, so packs can cover only the roles they care about.
-- Heading levels are already supported this way: adding `heading1.wav` through `heading6.wav` gives each level its own sound.
+Typing packs are free-form: any file name works, and the add-on picks one at
+random for each key press. Existing packs use `key1.wav` through `key4.wav`,
+`space.wav` and `enter.wav`.
 
-Typing sounds use the prefix `type_`; they are played randomly while typing.
+All wav files are decoded and converted at load time to stereo, 16-bit,
+48000 Hz PCM, so any standard wav works whatever its original rate or channel
+count. Keep clips short, a few hundred milliseconds, for the best experience.
 
-All WAV files are decoded and converted at load time to stereo, 16-bit, 48000 Hz PCM, so any standard WAV works as a source regardless of its original rate or channel count. Keep clips short (a few hundred milliseconds) for the best experience.
+Ship packs without metadata. A recording tool writes an author, a title, the
+encoder and a date into the file; the store's build strips those chunks out and
+`tools/strip_wav_metadata.py check <folder>` tells you whether a pack still has
+them.
 
 ## Sending changes
 

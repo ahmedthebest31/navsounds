@@ -7,12 +7,12 @@ name = "navSounds"
 version = "2.3.0"
 description = "NVDA add-on providing navigation and typing sound effects"
 readme = "README.md"
-license = {text = "GPL-2.0-or-later"}
+license = {text = "GPL-2.0-only"}
 requires-python = ">=3.11"
 classifiers = [
     "Development Status :: 5 - Production/Stable",
     "Intended Audience :: End Users/Desktop",
-    "License :: OSI Approved :: GNU General Public License v2 or later (GPLv2+)",
+    "License :: OSI Approved :: GNU General Public License v2 (GPLv2)",
     "Operating System :: Microsoft :: Windows",
     "Programming Language :: Python :: 3",
     "Topic :: Accessibility",

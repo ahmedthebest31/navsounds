@@ -26,24 +26,29 @@ The importer takes the theme name from the deepest folder shared by the wav
 files, so a flat archive falls back to the archive name. Keeping the two equal
 means the store name, the file name, and the imported theme name all agree.
 
-`sample.wav` should be a genuine recording of the pack, but it does not have to be
-a byte-for-byte copy of one file inside the zip: a longer excerpt that shows the
-pack off is allowed. It does have to be a 16 or 32 bit PCM wav between 0.2 and 30
-seconds, because the tests decode it and browsers refuse anything they cannot
-play.
+Both the archive and `sample.wav` are built from the pack in the add-on by
+`tools/build_store_assets.py`, and the tests compare them to it: the archive file
+by file, the preview byte for byte. A zip built by hand fails those tests, which
+is the point, because a stale one is invisible otherwise. The preview is made of
+the pack's own frames, the sounds one after another with a short silence between
+them, repeated if the pack is very short, so it always demonstrates the pack it
+sits under.
 
 ## Adding a pack
 
-1. Put the archive and the sample in `store/packs/<slug>/`. The repository
-   ignores `*.zip` for build artifacts, so `.gitignore` carries a negation for
-   `store/packs/`; `tests/test_store_page.py` fails if that rule ever stops
-   working, because an ignored zip still renders on the page but never reaches
-   GitHub.
+1. Add the pack to `PACKS` in `tools/build_store_assets.py`, then run it: it
+   writes `store/packs/<slug>/<slug>.zip` and `sample.wav` and puts the download
+   size on the page. The repository ignores `*.zip` for build artifacts, so
+   `.gitignore` carries a negation for `store/packs/`; `tests/test_store_page.py`
+   fails if that rule ever stops working, because an ignored zip still renders on
+   the page but never reaches GitHub.
 2. Add an `article.pack` to `index.html` with `data-category` set to
    `navigation` or `typing`, an `h3`, a description, an author, an `audio`
    element pointing at the sample, and a download link pointing at the zip.
 3. Run `uv run pytest tests/test_store_page.py`. It checks that every link and
-   sample in the page exists on disk and that every zip still imports.
+   sample in the page exists on disk, that every zip still imports, that each zip
+   holds exactly the files the add-on ships, that each preview is the one built
+   from its pack, and that the size on the card is the size of the file.
 
 Keep the card order in the same shape every time: name, description, author,
 player, download.

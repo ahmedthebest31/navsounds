@@ -205,6 +205,8 @@ legend {
 }
 
 .pack-author { color: var(--muted); font-size: 0.875rem; }
+.pack-meta { color: var(--muted); font-size: 0.875rem; margin-top: -0.25rem; }
+.preview-label { font-weight: 600; margin-bottom: 0.25rem; }
 
 .player-row { display: flex; flex-direction: column; gap: 8px; margin-top: 16px; }
 .player-row audio { width: 100%; min-height: 44px; }
@@ -267,10 +269,11 @@ footer {
 <header>
 	<p class="eyebrow">navSounds add-on for NVDA</p>
 	<h1>Sound store</h1>
-	<p class="lede">This is the sound store for the navSounds add-on. Every pack below is a
-		zip of wav files that the add-on imports from inside NVDA, so you can change the
-		sounds without reinstalling the add-on. Navigation packs cover controls and states,
-		typing packs cover keyboard echoes in text fields.</p>
+	<p class="lede">A pack is a set of sound files you can give the navSounds add-on instead
+		of the ones it ships with: navigation packs cover the controls and states you move to,
+		typing packs cover the keyboard sound in text fields. Each one below is a zip of wav
+		files that the add-on imports from inside NVDA, so you can change the sounds without
+		reinstalling anything.</p>
 	<p class="muted">All sounds are plain wav files. Nothing here runs code: an imported pack
 		is only ever a list of audio files.</p>
 </header>
@@ -280,7 +283,8 @@ footer {
 	<h2 id="how-heading">How to install a pack</h2>
 	<ol class="how">
 		<li>Download the <code>.zip</code> of the pack you want from the list below.</li>
-		<li>Open the NVDA settings dialog and go to the navSounds panel.</li>
+		<li>In NVDA, open the menu, then Preferences, then Settings, and choose
+			<strong>navigation sounds</strong>.</li>
 		<li>Press <strong>import sound theme...</strong> and choose the zip you downloaded.</li>
 		<li>Say which sounds it contains, then pick the new theme from <strong>select sound</strong>
 			or <strong>select typing sound</strong> and apply the settings.</li>
@@ -293,7 +297,7 @@ footer {
 	<h2 id="packs-heading">Sound packs</h2>
 
 	<fieldset>
-		<legend>Show</legend>
+		<legend>Filter packs by kind</legend>
 		<div class="filters">
 			<label class="filter"><input type="radio" name="pack-filter" value="all" checked> All packs</label>
 			<label class="filter"><input type="radio" name="pack-filter" value="navigation"> Navigation sounds</label>
@@ -303,55 +307,67 @@ footer {
 
 	<p id="pack-status" role="status" aria-atomic="true" class="muted"></p>
 
+	<p class="notice">Both packs below already ship with the add-on. They are here so you can
+		download and import them the same way as any other pack, and so you have a working
+		example of the format.</p>
+
 	<div class="pack-grid">
 		<article class="pack" data-category="navigation">
 			<div class="pack-head">
 				<h3>Voiceover</h3>
-				<span class="badge">Navigation</span>
+				<span class="badge">Navigation sounds</span>
 			</div>
 			<p>Fifteen navigation sounds for button, checkbox, clock, combobox, document,
 				editable text, icon, link, list item, menu item, radio button, slider, split
 				button, tab, and tree view item.</p>
 			<p class="pack-author">by <a href="https://github.com/ahmedthebest31">ahmedthebest31</a></p>
+			<p class="pack-meta"><span class="size" data-for="packs/voiceover/voiceover.zip">196 KB</span>
+				to download, and it matches the pack in the add-on.</p>
+			<p class="preview-label" id="preview-voiceover">Preview of Voiceover</p>
 			<div class="player-row">
 				<audio controls preload="none" data-player data-name="Voiceover" data-wave="wave-voiceover"
 					src="packs/voiceover/sample.wav"
-					aria-label="Sound preview of the Voiceover navigation pack"></audio>
+					aria-labelledby="preview-voiceover"></audio>
 				<canvas class="wave" id="wave-voiceover" width="600" height="48" aria-hidden="true" hidden></canvas>
 			</div>
-			<a class="button" href="packs/voiceover/voiceover.zip" download>Download the zip</a>
+			<a class="button" href="packs/voiceover/voiceover.zip" download>Download Voiceover</a>
 		</article>
 
 		<article class="pack" data-category="typing">
 			<div class="pack-head">
 				<h3>Classic Typewriter</h3>
-				<span class="badge">Typing</span>
+				<span class="badge">Typing sounds</span>
 			</div>
 			<p>Six typing sounds with the slightly uneven strike of a mechanical keyboard. One
 				sound is played per key press while you type in a text field.</p>
 			<p class="pack-author">by <a href="https://github.com/ahmedthebest31">ahmedthebest31</a></p>
+			<p class="pack-meta"><span class="size" data-for="packs/classic-typewriter/classic-typewriter.zip">214 KB</span>
+				to download, and it matches the pack in the add-on.</p>
+			<p class="preview-label" id="preview-classic-typewriter">Preview of Classic Typewriter</p>
 			<div class="player-row">
 				<audio controls preload="none" data-player data-name="Classic Typewriter" data-wave="wave-classic-typewriter"
 					src="packs/classic-typewriter/sample.wav"
-					aria-label="Sound preview of the Classic Typewriter typing pack"></audio>
+					aria-labelledby="preview-classic-typewriter"></audio>
 				<canvas class="wave" id="wave-classic-typewriter" width="600" height="48" aria-hidden="true" hidden></canvas>
 			</div>
-			<a class="button" href="packs/classic-typewriter/classic-typewriter.zip" download>Download the zip</a>
+			<a class="button" href="packs/classic-typewriter/classic-typewriter.zip" download>Download Classic Typewriter</a>
 		</article>
 	</div>
 
 	<p id="packs-empty" hidden>No packs in this category yet.</p>
 
-	<p class="notice">Both packs above already ship with the add-on. They are listed here so you
-		can download and import them the same way as any other pack, and so you have a working
-		example of the format.</p>
 </section>
 
 <section aria-labelledby="submit-heading">
 	<h2 id="submit-heading">Submit a pack</h2>
 	<p class="prose">Made your own sounds? Open a new issue with the sound theme submission form,
 		describe the pack, and attach the zip. If you attach a short audio sample as well it
-		becomes the preview on this page, so people can hear the pack before they download it.</p>
+		becomes the preview on this page, so people can hear the pack before they download it.
+		Submitting needs a GitHub account, because the form is a GitHub issue; browsing and
+		downloading packs does not.</p>
+	<p class="prose">A pack you send in stays yours. By sending it you confirm that you have the
+		right to share the sounds in it, and that they may be downloaded and used by anyone who
+		wants them; the form asks you to confirm that before it will accept the pack.</p>
 	<div class="actions">
 		<a class="button" href="https://github.com/ahmedthebest31/navsounds/issues/new?template=sound_theme_submission.yml">Open the submission form</a>
 	</div>
@@ -372,7 +388,9 @@ footer {
 
 <footer>
 	<p>navSounds is free software. Packs on this page are contributed by their authors and are
-		listed here as a convenience; report a problem with one in the repository issue tracker.</p>
+		listed here as a convenience: download them, use them with the add-on, and pass them on as
+		long as you keep the author's credit. Report a problem with one in the repository issue
+		tracker.</p>
 </footer>
 
 </div>

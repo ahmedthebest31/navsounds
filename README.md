@@ -1,5 +1,6 @@
 # Navigation Sounds
 
+[![Downloads](https://img.shields.io/github/downloads/ahmedthebest31/navsounds/total)](https://github.com/ahmedthebest31/navsounds/releases)
 [![CI](https://github.com/ahmedthebest31/navsounds/actions/workflows/build_addon.yml/badge.svg)](https://github.com/ahmedthebest31/navsounds/actions/workflows/build_addon.yml)
 [![License: GPL v2](https://img.shields.io/badge/License-GPL%20v2-blue.svg)](https://www.gnu.org/licenses/old-licenses/gpl-2.0.html)
 [![NVDA Compatibility](https://img.shields.io/badge/NVDA-2019.3%2B-brightgreen.svg)](https://www.nvaccess.org/download/)
@@ -15,7 +16,7 @@ NVDA add-on that plays sounds when you move between elements and when you type. 
 - Import your own sound packs from a .zip file.
 - Browse and download community packs from the sound store.
 - Runs on NVDA 2019.3 and newer on Windows.
-- Translated into English, Arabic, Italian, French, Spanish, Portuguese, Polish, Ukrainian, Vietnamese and Simplified Chinese.
+- Translated into Arabic, French, German, Italian, Polish, Portuguese, Spanish, Ukrainian, Vietnamese and Simplified Chinese.
 
 ## Installation
 
@@ -32,6 +33,13 @@ For users on NVDA 2023.2 or newer:
 3. NVDA will restart automatically. Enjoy the enhanced audio feedback with Navigation Sounds!
 
 
+## On Linux
+
+There is a port of this add-on for the Orca screen reader:
+[navsounds-orca](https://github.com/ahmedthebest31/navsounds-orca). It is a
+separate project with its own installer and its own settings window, and it
+ships the same sound packs.
+
 ## Sound Store
 
 **[Open the sound store](https://ahmedthebest31.github.io/navsounds/store/)**
@@ -45,6 +53,10 @@ Packs come from two places:
 
 - **Bundled with the add-on**: the sound effects that ship with Navigation Sounds.
 - **Submitted by the community**: anyone can send a pack in, see below.
+
+The archives on the store are built from the packs in this repository, with the
+wav metadata stripped out, so a pack you download carries no author, encoder or
+date tags.
 
 ### Installing a pack from the store
 
@@ -71,8 +83,8 @@ an imported copy of the same name under a different folder name keeps working.
 
 ### Submitting a pack
 
-Packs are contributed through GitHub issues, so no account or upload tooling
-beyond a GitHub login is needed:
+Packs are contributed through GitHub issues, so sending one needs a GitHub
+account and nothing else; downloading a pack needs no account at all.
 
 1. Open
    [a new sound pack issue](https://github.com/ahmedthebest31/navsounds/issues/new?template=sound_theme_submission.yml).
@@ -90,10 +102,26 @@ Once the pack is reviewed and tested it is added to the store, and you are
 credited on its card.
 
 
+## Development
+
+The add-on is plain Python and the tests do not need NVDA, a display or an audio
+device.
+
+- Python 3.11 or newer, and [uv](https://docs.astral.sh/uv/).
+- `uv sync` installs the tooling.
+- `uv run pytest tests` runs the suite.
+- `uv run ruff check navsounds tests` and `uv run ruff format navsounds tests`
+  keep it clean.
+
+Continuous integration runs the lint, the format check, the tests and an add-on
+build on every push and pull request, and a tag starting with `v` publishes the
+built add-on as a release. [CONTRIBUTING.md](./CONTRIBUTING.md) covers the setup,
+the sound pack format and how to send a change.
+
 ## Contributing
 
 Contributions are welcome! Whether you've found a bug, have an improvement idea, or want to contribute in any other way, check out our [Contributing Guide](./CONTRIBUTING.md) for details on how to get started.
 
 ## License
 
-This project is licensed under the [GNU General Public License, version 2](LICENSE).
+This project is licensed under the [GNU General Public License, version 2](LICENSE) (GPL-2.0), not under any later version.

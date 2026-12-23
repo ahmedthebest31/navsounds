@@ -8,6 +8,7 @@ through the real importer, and the submission form asks for everything needed to
 add a pack.
 """
 
+import importlib.util
 import re
 import shutil
 import subprocess
@@ -25,6 +26,16 @@ REPO_ROOT = Path(__file__).resolve().parents[1]
 STORE_DIR = REPO_ROOT / "store"
 PAGE = STORE_DIR / "index.html"
 FORM = REPO_ROOT / ".github" / "ISSUE_TEMPLATE" / "sound_theme_submission.yml"
+
+
+def load_builder():
+	"""The script that builds the store's downloads and previews."""
+	path = REPO_ROOT / "tools" / "build_store_assets.py"
+	spec = importlib.util.spec_from_file_location("build_store_assets", path)
+	module = importlib.util.module_from_spec(spec)
+	spec.loader.exec_module(module)
+	return module
+
 
 CATEGORY_KINDS = {
 	"navigation": theme_import.NAV_KIND,
@@ -181,6 +192,116 @@ def test_every_store_archive_still_imports(category, tmp_path):
 		)
 		assert result.file_count == len(expected)
 		assert result.skipped_count == 0, f"{card['name']} has a file the importer cannot read"
+
+
+def test_every_store_archive_matches_the_pack_that_ships():
+	"""The store must hand out the same sounds the add-on bundles.
+
+	This is the check that was missing: the typewriter zip was still the version
+	from before the packs were re-encoded in April 2026, and it imported fine, so
+	nothing noticed.
+	"""
+	builder = load_builder()
+	for card in cards():
+		slug = Path(card["archive"]).stem
+		source = builder.source_for(slug)
+		assert source is not None, f"{card['name']} has no pack in the add-on to build from"
+		expected = builder.zip_entries(source)
+		assert expected, f"{card['name']} would build an empty archive"
+		with zipfile.ZipFile(STORE_DIR / card["archive"]) as archive:
+			assert archive.namelist() == [name for name, _data in expected], (
+				f"{card['name']} does not hold the files the add-on ships"
+			)
+			for name, data in expected:
+				assert archive.read(name) == data, f"{card['name']}: {name} is not the file the add-on ships"
+
+
+def test_every_preview_is_made_only_of_its_pack():
+	"""A preview has to demonstrate the pack it sits under. The builder makes it
+	from the pack's own frames, so an exact comparison is the honest check."""
+	builder = load_builder()
+	for card in cards():
+		slug = Path(card["archive"]).stem
+		source = builder.source_for(slug)
+		assert source is not None, f"{card['name']} has no pack to build a preview from"
+		expected = builder.sample_bytes(source)
+		actual = (STORE_DIR / card["sample"]).read_bytes()
+		assert actual == expected, (
+			f"the preview for {card['name']} is not the one built from its pack; "
+			"run python3 tools/build_store_assets.py"
+		)
+
+
+def test_every_card_shows_the_size_of_its_download():
+	"""A size that is typed by hand drifts; this one is written by the builder
+	and checked here against the file on disk."""
+	builder = load_builder()
+	source = page()
+	for card in cards():
+		marker = f'data-for="{card["archive"]}"'
+		assert marker in source, f"{card['name']} shows no download size"
+		start = source.index(">", source.index(marker)) + 1
+		shown = source[start : source.index("</span>", start)].strip()
+		actual = (STORE_DIR / card["archive"]).stat().st_size
+		assert shown == builder.human_size(actual), (
+			f"{card['name']} says {shown} but the archive is {builder.human_size(actual)}"
+		)
+
+
+def test_every_download_link_says_which_pack_it_downloads():
+	"""A screen reader moving link to link hears "Download Voiceover" once and
+	"Download the zip" twice; the second tells nobody which pack it belongs to."""
+	source = page()
+	labels = []
+	for card in cards():
+		body = search(
+			rf'<a class="button"[^>]*href="{re.escape(card["archive"])}"[^>]*>(.*?)</a>', source, "a download link"
+		)
+		label = re.sub(r"<[^>]+>", "", body.group(1)).strip()
+		labels.append(label)
+		assert card["name"] in label, f"the download link for {card['name']} does not name it"
+	assert len(set(labels)) == len(labels), f"two download links read the same: {labels}"
+
+
+def test_every_preview_has_a_visible_label_that_names_its_pack():
+	"""The player is announced by the label next to it, and the label has to
+	point at a real element, or the control ends up with no name at all."""
+	source = page()
+	for _category, body in PACK_CARD.findall(source):
+		name = search(r"<h3>(.*?)</h3>", body, "a pack name").group(1).strip()
+		card = {"name": name}
+		audio = search(r"<audio\b[^>]*>", body, "a preview player").group(0)
+		labelled = search(r'aria-labelledby="([^"]+)"', audio, "the preview's label reference").group(1)
+		label = search(rf'id="{re.escape(labelled)}"[^>]*>(.*?)</', source, "the preview's label")
+		text = re.sub(r"<[^>]+>", "", label.group(1)).strip()
+		assert text, f"the preview label for {card['name']} is empty"
+		assert card["name"] in text, f"the preview label for {card['name']} does not name it"
+
+
+def test_the_install_steps_name_controls_the_add_on_still_has():
+	"""The page tells people to press buttons by name. If the add-on renames one,
+	the instructions stop matching what is on screen and nothing else notices."""
+	settings = REPO_ROOT / "navsounds" / "globalPlugins" / "NavigationSounds" / "settings.py"
+	addon = settings.read_text(encoding="utf-8")
+	source = page()
+	for label in ("import sound theme...", "select sound", "select typing sound", "open theme store"):
+		assert f'"{label}"' in addon, f"the add-on no longer has a control called {label}"
+		assert label in source, f"the store page does not mention {label}"
+
+
+def test_the_page_says_submitting_needs_a_github_account():
+	source = page()
+	assert "GitHub account" in source, "the page does not say a submission needs an account"
+
+
+def test_the_page_and_the_form_say_what_a_downloader_may_do():
+	page_source = page().lower()
+	form_source = form().lower()
+	assert "right to share" in page_source or "right to" in page_source, (
+		"the page does not say what a contributor confirms"
+	)
+	assert "download" in page_source and "credit" in page_source, "the page does not say what a downloader may do"
+	assert "right to share" in form_source, "the form does not say what the contributor confirms"
 
 
 def test_the_store_folder_is_not_inside_the_packaged_addon():
