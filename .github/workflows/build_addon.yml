@@ -1,4 +1,4 @@
-name: Build addon
+name: Build add-on
 
 on:
   push:
@@ -47,7 +47,13 @@ jobs:
     needs: test
     steps:
       - uses: actions/checkout@v7
-      - name: Read manifest and build addon
+      # The packs carry no provenance metadata: the tool drops the RIFF chunks
+      # that hold it and keeps the audio byte for byte, then proves it did.
+      - name: Strip wav metadata
+        run: |
+          python3 tools/strip_wav_metadata.py strip navsounds
+          python3 tools/strip_wav_metadata.py check navsounds
+      - name: Read the manifest and build the add-on
         id: build
         run: |
           # NVDA add-on manifests have no INI section header; inject one so
