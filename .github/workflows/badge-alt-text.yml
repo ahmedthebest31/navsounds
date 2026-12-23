@@ -5,6 +5,9 @@ name: Badge alt text
 # done by the shared workflow in ahmedthebest31/.github; this file only calls
 # it. Runs weekly and on demand, commits only when a value changed, and does
 # nothing in a repository whose README has no badge.
+#
+# main is protected with required checks (lint, test, build), so the change
+# runs those checks first and lands once they pass.
 
 on:
   schedule:
@@ -13,7 +16,10 @@ on:
 
 permissions:
   contents: write
+  pull-requests: write
 
 jobs:
   badge-alt-text:
     uses: ahmedthebest31/.github/.github/workflows/badge-alt-text.yml@main
+    with:
+      check_workflow: build_addon.yml
