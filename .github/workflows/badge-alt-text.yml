@@ -6,11 +6,9 @@ name: Badge alt text
 # it. Runs weekly and on demand, commits only when a value changed, and does
 # nothing in a repository whose README has no badge.
 #
-# main is protected with required status checks (lint, test, build), and this
-# repository does not let GitHub Actions open a pull request, so a direct push
-# is refused and the run reports that instead of failing. Once Actions may open
-# pull requests here, add `with: check_workflow: build_addon.yml` and the
-# change lands through a pull request that merges itself after the checks pass.
+# main is protected with required checks (lint, test, build), so a changed
+# value goes to a badge-alt-text branch, runs those checks through
+# build_addon.yml, and merges through a pull request once they pass.
 
 on:
   schedule:
@@ -25,3 +23,5 @@ permissions:
 jobs:
   badge-alt-text:
     uses: ahmedthebest31/.github/.github/workflows/badge-alt-text.yml@main
+    with:
+      check_workflow: build_addon.yml
