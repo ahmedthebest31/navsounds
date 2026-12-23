@@ -1,9 +1,9 @@
 # Navigation Sounds
 
-[![Downloads](https://img.shields.io/github/downloads/ahmedthebest31/navsounds/total)](https://github.com/ahmedthebest31/navsounds/releases)
-[![CI](https://github.com/ahmedthebest31/navsounds/actions/workflows/build_addon.yml/badge.svg)](https://github.com/ahmedthebest31/navsounds/actions/workflows/build_addon.yml)
+[![downloads: 63k](https://img.shields.io/github/downloads/ahmedthebest31/navsounds/total)](https://github.com/ahmedthebest31/navsounds/releases)
+[![build: passing](https://github.com/ahmedthebest31/navsounds/actions/workflows/build_addon.yml/badge.svg)](https://github.com/ahmedthebest31/navsounds/actions/workflows/build_addon.yml)
 [![License: GPL v2](https://img.shields.io/badge/License-GPL%20v2-blue.svg)](https://www.gnu.org/licenses/old-licenses/gpl-2.0.html)
-[![NVDA Compatibility](https://img.shields.io/badge/NVDA-2019.3%2B-brightgreen.svg)](https://www.nvaccess.org/download/)
+[![NVDA: 2019.3+](https://img.shields.io/badge/NVDA-2019.3%2B-brightgreen.svg)](https://www.nvaccess.org/download/)
 
 NVDA add-on that plays sounds when you move between elements and when you type. Different roles and states get different sounds, and you can swap the whole sound set.
 
