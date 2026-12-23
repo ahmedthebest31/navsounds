@@ -7,6 +7,26 @@
 
 NVDA add-on that plays sounds when you move between elements and when you type. Different roles and states get different sounds, and you can swap the whole sound set.
 
+## Why navsounds?
+
+A screen reader tells you what an element is by saying it. That is accurate, and it is slow: a dialog with twenty controls costs twenty sentences, and by the fifteenth you stop listening.
+
+A sound says the same thing in a fraction of a second. A button sounds like a button, a heading like a heading, a checked box like a checked box, an edit field like an edit field. You learn the shape of a window by ear instead of by counting words, and the one thing that is different is the one thing that sounds different.
+
+What it changes in practice:
+
+- A list of forty items can be skimmed in seconds, because every item sounds like an item and the selected one sounds selected.
+- You can tell a checkbox from a button without waiting for the word.
+- Typing has a sound, so you hear a key register, and a different one when a field refuses it.
+- Hovering the mouse plays the same sounds, so you are just as fast with it.
+- The whole app gets faster to use, not just shorter to hear: you reach what you want in one sound instead of one sentence.
+
+This add-on does not replace speech. NVDA says everything it always said; the sound arrives with it, so you can move quickly and still have the words when you need them.
+
+The add-on is very customizable. Every group has its own switch: roles, states, mouse hover, and the typing sound. And because the sound already tells you the type and the state, you can turn off the spoken role and state in the settings, so the same thing does not reach you twice.
+
+The sounds come from packs you can swap or make yourself.
+
 ## Features
 
 - Play a sound for the role and state of the element you land on (buttons, links, headings, checkboxes, and so on).
