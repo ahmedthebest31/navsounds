@@ -1,0 +1,19 @@
+name: Badge alt text
+
+# Keeps every badge's alt text carrying the value the badge shows, so a screen
+# reader announces "downloads: 63k" instead of just "Downloads". The work is
+# done by the shared workflow in ahmedthebest31/.github; this file only calls
+# it. Runs weekly and on demand, commits only when a value changed, and does
+# nothing in a repository whose README has no badge.
+
+on:
+  schedule:
+    - cron: "23 4 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  badge-alt-text:
+    uses: ahmedthebest31/.github/.github/workflows/badge-alt-text.yml@main
