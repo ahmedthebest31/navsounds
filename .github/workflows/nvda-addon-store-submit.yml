@@ -1,0 +1,43 @@
+name: Submit release to the NVDA add-on store
+
+# Every published release is submitted to the NVDA Add-on Store automatically,
+# so publishing a version no longer needs a hand-filled form. The work is done
+# by the shared workflow in ahmedthebest31/.github; this file only calls it.
+#
+# The submission opens an issue in nvaccess/addon-datastore, and the store's own
+# pipeline validates the add-on file, scans it with VirusTotal and merges it.
+# A version that already has an issue is skipped, and a submission problem
+# never affects the release.
+#
+# NVDA_STORE_TOKEN is a classic GitHub token with the public_repo scope, stored
+# as a repository secret. It expires on 2027-03-10, so it needs rotating before
+# then.
+#
+# To check the wiring without submitting anything, run this workflow by hand
+# with a tag and leave "dry run" switched on.
+
+on:
+  release:
+    types: [published]
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: Release tag to submit, for example v2.3.0.
+        required: true
+        type: string
+      dry_run:
+        description: Check everything but do not open the submission issue.
+        required: false
+        type: boolean
+        default: true
+
+permissions:
+  contents: read
+
+jobs:
+  submit:
+    uses: ahmedthebest31/.github/.github/workflows/nvda-addon-store-submit.yml@main
+    with:
+      token: ${{ secrets.NVDA_STORE_TOKEN }}
+      tag: ${{ github.event.release.tag_name || inputs.tag }}
+      dry_run: ${{ inputs.dry_run || false }}
