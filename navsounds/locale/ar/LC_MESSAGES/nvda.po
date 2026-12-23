@@ -16,68 +16,243 @@ msgstr ""
 "Generated-By: pygettext.py 1.5\n"
 "X-Generator: Poedit 3.3.2\n"
 
-#: C:\Users\Mesteranas1\AppData\Roaming\nvda\addons\navSounds\globalPlugins\NavigationSounds\__init__.py:67
-#: C:\Users\Mesteranas1\AppData\Roaming\nvda\addons\navSounds\globalPlugins\NavigationSounds\__init__.py:122
-#: C:\Users\Mesteranas1\AppData\Roaming\nvda\addons\navSounds\globalPlugins\NavigationSounds\__init__.py:133
-msgid "navigation sounds"
-msgstr "أصوات التنقل"
+#: navsounds/globalPlugins/NavigationSounds/settings.py:403
+msgid "choose how you would like to donate"
+msgstr "اختر طريقة التبرع"
 
-#: C:\Users\Mesteranas1\AppData\Roaming\nvda\addons\navSounds\globalPlugins\NavigationSounds\__init__.py:106
+#: navsounds/globalPlugins/NavigationSounds/settings.py:423
+msgid "close"
+msgstr "إغلاق"
+
+#: navsounds/globalPlugins/NavigationSounds/__init__.py:515
 msgid "Disable navigation sounds"
 msgstr "تعطيل أصوات التنقل"
 
-#: C:\Users\Mesteranas1\AppData\Roaming\nvda\addons\navSounds\globalPlugins\NavigationSounds\__init__.py:108
-msgid "Enable navigation sounds"
-msgstr "تفعيل أصوات التنقل"
-
-#: C:\Users\Mesteranas1\AppData\Roaming\nvda\addons\navSounds\globalPlugins\NavigationSounds\__init__.py:112
+#: navsounds/globalPlugins/NavigationSounds/__init__.py:525
 msgid "Disable typing sounds"
 msgstr "تعطيل أصوات الكتابة"
 
-#: C:\Users\Mesteranas1\AppData\Roaming\nvda\addons\navSounds\globalPlugins\NavigationSounds\__init__.py:114
+#: navsounds/globalPlugins/NavigationSounds/settings.py:411
+msgid "do not show this again"
+msgstr "لا تُظهر هذا مرة أخرى"
+
+#: navsounds/globalPlugins/NavigationSounds/settings.py:161
+msgid "donate"
+msgstr "التبرع"
+
+#: navsounds/globalPlugins/NavigationSounds/settings.py:416
+msgid "donate with InstaPay Egypt"
+msgstr "التبرع عبر InstaPay مصر"
+
+#: navsounds/globalPlugins/NavigationSounds/settings.py:414
+msgid "donate with PayPal"
+msgstr "التبرع عبر PayPal"
+
+#: navsounds/globalPlugins/NavigationSounds/__init__.py:519
+msgid "Enable navigation sounds"
+msgstr "تفعيل أصوات التنقل"
+
+#: navsounds/globalPlugins/NavigationSounds/settings.py:116
+msgid "enable typing sound in text boxes only"
+msgstr "تشغيل أصوات الكتابة في حقول النص فقط"
+
+#: navsounds/globalPlugins/NavigationSounds/__init__.py:527
 msgid "Enable typing sounds"
 msgstr "تفعيل أصوات الكتابة"
 
-#: C:\Users\Mesteranas1\AppData\Roaming\nvda\addons\navSounds\globalPlugins\NavigationSounds\__init__.py:117
-msgid ""
-"Pressing it once toggles between on and off object sounds, and Pressing "
-"twice  it toggles between on and off typing sounds."
-msgstr ""
-"يءدي الضغت عليه مرة واحدة إلى تفعيل/تعطيل أصوات التنقل ومرتين لتفعيل/"
-"تعطيل أصوات الكتابة"
+#: navsounds/globalPlugins/NavigationSounds/settings.py:150
+msgid "import sound theme..."
+msgstr "استيراد حزمة أصوات..."
 
-#: C:\Users\Mesteranas1\AppData\Roaming\nvda\addons\navSounds\globalPlugins\NavigationSounds\__init__.py:125
-msgid "select sound"
-msgstr "أختر الصوت"
-
-#: C:\Users\Mesteranas1\AppData\Roaming\nvda\addons\navSounds\globalPlugins\NavigationSounds\__init__.py:129
-msgid "say roles"
-msgstr "نطق أنواع الكائنات"
-
-#: C:\Users\Mesteranas1\AppData\Roaming\nvda\addons\navSounds\globalPlugins\NavigationSounds\__init__.py:131
-msgid "say states"
-msgstr "نطق حالة العنصر"
-
-#: C:\Users\Mesteranas1\AppData\Roaming\nvda\addons\navSounds\globalPlugins\NavigationSounds\__init__.py:135
+#: navsounds/globalPlugins/NavigationSounds/settings.py:112
 msgid "keyboard typing sound"
-msgstr "أصوات الكتابة على اللوحة"
+msgstr "أصوات الكتابة على لوحة المفاتيح"
 
-#: C:\Users\Mesteranas1\AppData\Roaming\nvda\addons\navSounds\globalPlugins\NavigationSounds\__init__.py:137
-msgid "enable typing sound in text boxes only"
-msgstr "تفعيل أصوات الكتابة في مربعات التحرير فقت"
+#: navsounds/globalPlugins/NavigationSounds/settings.py:103
+msgid "mouse hover delay (ms)"
+msgstr "تأخير مرور مؤشر الفأرة (مللي ثانية)"
 
-#: C:\Users\Mesteranas1\AppData\Roaming\nvda\addons\navSounds\globalPlugins\NavigationSounds\__init__.py:139
+#: navsounds/globalPlugins/NavigationSounds/__init__.py:146
+#: navsounds/globalPlugins/NavigationSounds/settings.py:74
+#: navsounds/globalPlugins/NavigationSounds/settings.py:96
+msgid "navigation sounds"
+msgstr "أصوات التنقل"
+
+#: navsounds/globalPlugins/NavigationSounds/settings.py:251
+msgid "navigation sounds (roles and states)"
+msgstr "أصوات التنقل (الأدوار والحالات)"
+
+#: navsounds/globalPlugins/NavigationSounds/settings.py:397
+msgid ""
+"navSounds is free, and it always will be. A lot of work went into keeping it "
+"fast, light and reliable on every device, including yours. If you like it, a "
+"small donation helps that work continue."
+msgstr ""
+"‏navSounds مجاني وسيبقى مجانيًا. بُذل جهد كبير ليبقى سريعًا وخفيفًا وموثوقًا "
+"على كل جهاز، بما في ذلك جهازك. إن أعجبتك الإضافة، فتبرّع صغير يساعد على "
+"استمرار هذا العمل."
+
+#: navsounds/globalPlugins/NavigationSounds/theme_import.py:335
+msgid "no free name was found for the imported theme"
+msgstr "لم يُعثر على اسم متاح للحزمة المستوردة"
+
+#: navsounds/globalPlugins/NavigationSounds/settings.py:157
+msgid "open bundled sounds folder"
+msgstr "فتح مجلد الأصوات المرفقة"
+
+#: navsounds/globalPlugins/NavigationSounds/settings.py:215
+msgid "open sound theme archive"
+msgstr "فتح أرشيف حزمة أصوات"
+
+#: navsounds/globalPlugins/NavigationSounds/settings.py:148
+msgid "open theme store"
+msgstr "فتح متجر الأصوات"
+
+#: navsounds/globalPlugins/NavigationSounds/settings.py:155
+msgid "open themes folder"
+msgstr "فتح مجلد الحزم المستوردة"
+
+#: navsounds/globalPlugins/NavigationSounds/settings.py:131
+msgid "play navigation sounds during arrow key navigation"
+msgstr "تشغيل أصوات التنقل عند التنقل بمفاتيح الأسهم"
+
+#: navsounds/globalPlugins/NavigationSounds/settings.py:99
+msgid "play sounds on mouse hover"
+msgstr "تشغيل الأصوات عند مرور مؤشر الفأرة"
+
+#: navsounds/globalPlugins/NavigationSounds/__init__.py:532
+msgid ""
+"Pressing it once toggles the object sounds on and off, and pressing it twice "
+"toggles the typing sounds."
+msgstr ""
+"ضغطة واحدة تُشغّل أصوات العناصر وتوقفها، وضغطتان تبدّلان أصوات الكتابة."
+
+#: navsounds/globalPlugins/NavigationSounds/settings.py:90
+msgid "say element roles"
+msgstr "نطق أدوار العناصر"
+
+#: navsounds/globalPlugins/NavigationSounds/settings.py:93
+msgid "say element states"
+msgstr "نطق حالات العناصر"
+
+#: navsounds/globalPlugins/NavigationSounds/settings.py:85
+msgid "select sound"
+msgstr "اختر حزمة أصوات التنقل"
+
+#: navsounds/globalPlugins/NavigationSounds/settings.py:119
 msgid "select typing sound"
-msgstr "أختر أصوات الكتابة"
+msgstr "اختر حزمة أصوات الكتابة"
 
-#: C:\Users\Mesteranas1\AppData\Roaming\nvda\addons\navSounds\globalPlugins\NavigationSounds\__init__.py:143
+#: navsounds/globalPlugins/NavigationSounds/settings.py:395
+msgid "support navSounds development"
+msgstr "ادعم تطوير navSounds"
+
+#: navsounds/globalPlugins/NavigationSounds/theme_import.py:237
+msgid "the archive contains an absolute path"
+msgstr "يحتوي الأرشيف على مسار مطلق"
+
+#: navsounds/globalPlugins/NavigationSounds/theme_import.py:240
+msgid "the archive contains an unsafe path"
+msgstr "يحتوي الأرشيف على مسار غير آمن"
+
+#: navsounds/globalPlugins/NavigationSounds/theme_import.py:158
+msgid "the archive contains no readable sound files"
+msgstr "لا يحتوي الأرشيف على ملفات صوتية قابلة للقراءة"
+
+#: navsounds/globalPlugins/NavigationSounds/theme_import.py:143
+msgid "the archive contains no sound files"
+msgstr "لا يحتوي الأرشيف على ملفات صوتية"
+
+#: navsounds/globalPlugins/NavigationSounds/theme_import.py:197
+msgid "the archive contains too many items"
+msgstr "يحتوي الأرشيف على عدد كبير جدًا من العناصر"
+
+#: navsounds/globalPlugins/NavigationSounds/theme_import.py:118
+#: navsounds/globalPlugins/NavigationSounds/theme_import.py:214
+msgid "the archive could not be read: {}"
+msgstr "تعذّرت قراءة الأرشيف: {}"
+
+#: navsounds/globalPlugins/NavigationSounds/theme_import.py:256
+msgid "the archive is too large to import"
+msgstr "الأرشيف أكبر من أن يُستورد"
+
+#: navsounds/globalPlugins/NavigationSounds/settings.py:200
+msgid "the bundled sounds folder could not be opened"
+msgstr "تعذّر فتح مجلد الأصوات المرفقة"
+
+#: navsounds/globalPlugins/NavigationSounds/settings.py:202
+msgid "the bundled sounds folder is opened"
+msgstr "تم فتح مجلد الأصوات المرفقة"
+
+#: navsounds/globalPlugins/NavigationSounds/settings.py:453
+msgid "the donation page could not be opened"
+msgstr "تعذّر فتح صفحة التبرع"
+
+#: navsounds/globalPlugins/NavigationSounds/settings.py:455
+msgid "the donation page is opened in your web browser"
+msgstr "تم فتح صفحة التبرع في متصفحك"
+
+#: navsounds/globalPlugins/NavigationSounds/theme_import.py:139
+msgid "the selected archive does not exist"
+msgstr "الأرشيف المحدد غير موجود"
+
+#: navsounds/globalPlugins/NavigationSounds/settings.py:235
+msgid "the theme could not be imported: {}"
+msgstr "تعذّر استيراد الحزمة: {}"
+
+#: navsounds/globalPlugins/NavigationSounds/theme_import.py:179
+msgid "the theme could not be installed: {}"
+msgstr "تعذّر تثبيت الحزمة: {}"
+
+#: navsounds/globalPlugins/NavigationSounds/settings.py:210
+msgid "the theme store could not be opened, visit {}"
+msgstr "تعذّر فتح متجر الأصوات، زر {}"
+
+#: navsounds/globalPlugins/NavigationSounds/settings.py:208
+msgid "the theme store is opened in your web browser"
+msgstr "تم فتح متجر الأصوات في متصفحك"
+
+#: navsounds/globalPlugins/NavigationSounds/settings.py:190
+msgid "the themes folder could not be opened"
+msgstr "تعذّر فتح مجلد الحزم"
+
+#: navsounds/globalPlugins/NavigationSounds/settings.py:192
+msgid "the themes folder is opened, your imported themes are inside it"
+msgstr "تم فتح مجلد الحزم، وفيه الحزم التي استوردتها"
+
+#: navsounds/globalPlugins/NavigationSounds/theme_import.py:149
+msgid "the user themes folder could not be created: {}"
+msgstr "تعذّر إنشاء مجلد الحزم: {}"
+
+#: navsounds/globalPlugins/NavigationSounds/settings.py:239
+msgid "theme '{}' was imported with {} sound files"
+msgstr "تم استيراد الحزمة '{}' وفيها {} ملف صوتي"
+
+#: navsounds/globalPlugins/NavigationSounds/settings.py:216
+msgid "theme archives"
+msgstr "أرشيفات الحزم"
+
+#: navsounds/globalPlugins/NavigationSounds/settings.py:252
+#: navsounds/globalPlugins/NavigationSounds/settings.py:257
+msgid "theme type"
+msgstr "نوع الحزمة"
+
+#: navsounds/globalPlugins/NavigationSounds/settings.py:251
+msgid "typing sounds (keyboard)"
+msgstr "أصوات الكتابة (لوحة المفاتيح)"
+
+#: navsounds/globalPlugins/NavigationSounds/settings.py:135
 msgid "volume"
-msgstr "ألصوت"
+msgstr "مستوى الصوت"
 
-#: C:\Users\Mesteranas1\AppData\Roaming\nvda\addons\navSounds\globalPlugins\NavigationSounds\__init__.py:147
-msgid "open sounds folder"
-msgstr "فتح مجلد الأصوات"
+#: navsounds/globalPlugins/NavigationSounds/settings.py:254
+msgid "which sounds does '{}' contain?"
+msgstr "ما نوع الأصوات في '{}'؟"
 
-#: C:\Users\Mesteranas1\AppData\Roaming\nvda\addons\navSounds\globalPlugins\NavigationSounds\__init__.py:149
-msgid "donate"
-msgstr "تبرع"
+#: navsounds/globalPlugins/NavigationSounds/settings.py:241
+msgid "{} unusable file was skipped."
+msgstr "تم تخطي {} ملف غير صالح."
+
+#: navsounds/globalPlugins/NavigationSounds/settings.py:241
+msgid "{} {}"
+msgstr ""

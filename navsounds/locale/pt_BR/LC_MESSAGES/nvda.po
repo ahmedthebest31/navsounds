@@ -1,0 +1,63 @@
+# navSounds translations.
+# Language: pt_BR
+msgid ""
+msgstr ""
+"Project-Id-Version: navSounds\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: pt_BR\n"
+
+#: navsounds/globalPlugins/NavigationSounds/__init__.py:515
+msgid "Disable navigation sounds"
+msgstr "Sons de navegação desativados"
+
+#: navsounds/globalPlugins/NavigationSounds/__init__.py:525
+msgid "Disable typing sounds"
+msgstr "Sons de digitação desativados"
+
+#: navsounds/globalPlugins/NavigationSounds/settings.py:161
+msgid "donate"
+msgstr "Fazer uma doação"
+
+#: navsounds/globalPlugins/NavigationSounds/__init__.py:519
+msgid "Enable navigation sounds"
+msgstr "Sons de navegação ativados"
+
+#: navsounds/globalPlugins/NavigationSounds/settings.py:116
+msgid "enable typing sound in text boxes only"
+msgstr "Apenas reproduza sons de digitação em caixas de texto"
+
+#: navsounds/globalPlugins/NavigationSounds/__init__.py:527
+msgid "Enable typing sounds"
+msgstr "Sons de digitação ativados"
+
+#: navsounds/globalPlugins/NavigationSounds/settings.py:112
+msgid "keyboard typing sound"
+msgstr "Reproduzir sons ao digitar"
+
+#: navsounds/globalPlugins/NavigationSounds/__init__.py:146
+#: navsounds/globalPlugins/NavigationSounds/settings.py:74
+#: navsounds/globalPlugins/NavigationSounds/settings.py:96
+msgid "navigation sounds"
+msgstr "Sons de navegação"
+
+#: navsounds/globalPlugins/NavigationSounds/__init__.py:532
+msgid ""
+"Pressing it once toggles the object sounds on and off, and pressing it twice "
+"toggles the typing sounds."
+msgstr ""
+"Pressioná-lo uma vez alterna entre ativar e desativar sons de objetos e "
+"pressionar duas vezes alterna entre ativar e desativar sons de digitação."
+
+#: navsounds/globalPlugins/NavigationSounds/settings.py:85
+msgid "select sound"
+msgstr "Selecione um som"
+
+#: navsounds/globalPlugins/NavigationSounds/settings.py:119
+msgid "select typing sound"
+msgstr "Selecione o som de digitação"
+
+#: navsounds/globalPlugins/NavigationSounds/settings.py:135
+msgid "volume"
+msgstr "volume"

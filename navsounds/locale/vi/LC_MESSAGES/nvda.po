@@ -16,230 +16,234 @@ msgstr ""
 "Generated-By: pygettext.py 1.5\n"
 "X-Generator: Poedit 3.9\n"
 
-#: navsounds/globalPlugins/NavigationSounds/__init__.py
-msgid "navigation sounds"
-msgstr "âm thanh điều hướng"
-
-#: navsounds/globalPlugins/NavigationSounds/__init__.py
-msgid "Disable navigation sounds"
-msgstr "Tắt âm thanh điều hướng"
-
-#: navsounds/globalPlugins/NavigationSounds/__init__.py
-msgid "Enable navigation sounds"
-msgstr "Bật âm thanh điều hướng"
-
-#: navsounds/globalPlugins/NavigationSounds/__init__.py
-msgid "Disable typing sounds"
-msgstr "Tắt âm thanh gõ"
-
-#: navsounds/globalPlugins/NavigationSounds/__init__.py
-msgid "Enable typing sounds"
-msgstr "Bật âm thanh gõ"
-
-#: navsounds/globalPlugins/NavigationSounds/__init__.py
-msgid "Pressing it once toggles between on and off object sounds, and Pressing twice  it toggles between on and off typing sounds."
-msgstr "Nhấn một lần để chuyển đổi giữa bật và tắt âm thanh của đối tượng, nhấn hai lần để chuyển đổi giữa bật và tắt âm thanh gõ."
-
-#: navsounds/globalPlugins/NavigationSounds/settings.py
-msgid "select sound"
-msgstr "chọn âm thanh"
-
-#: navsounds/globalPlugins/NavigationSounds/settings.py
-msgid "say element roles"
-msgstr "nói vai trò của phần tử"
-
-#: navsounds/globalPlugins/NavigationSounds/settings.py
-msgid "say element states"
-msgstr "nói trạng thái phần tử"
-
-#: navsounds/globalPlugins/NavigationSounds/settings.py
-msgid "play sounds on mouse hover"
-msgstr "phát âm thanh khi di chuột"
-
-#: navsounds/globalPlugins/NavigationSounds/settings.py
-msgid "mouse hover delay (ms)"
-msgstr "độ trễ khi di chuột (ms)"
-
-#: navsounds/globalPlugins/NavigationSounds/settings.py
-msgid "keyboard typing sound"
-msgstr "âm thanh gõ bàn phím"
-
-#: navsounds/globalPlugins/NavigationSounds/settings.py
-msgid "enable typing sound in text boxes only"
-msgstr "chỉ bật âm thanh gõ trong hộp văn bản"
-
-#: navsounds/globalPlugins/NavigationSounds/settings.py
-msgid "select typing sound"
-msgstr "chọn âm thanh gõ"
-
-#: navsounds/globalPlugins/NavigationSounds/settings.py
-msgid "play navigation sounds during arrow key navigation"
-msgstr "phát âm thanh điều hướng trong khi điều hướng bằng phím mũi tên"
-
-#: navsounds/globalPlugins/NavigationSounds/settings.py
-msgid "volume"
-msgstr "âm lượng"
-
-#: navsounds/globalPlugins/NavigationSounds/settings.py
-msgid "open sounds folder"
-msgstr "mở thư mục âm thanh"
-
-#: navsounds/globalPlugins/NavigationSounds/settings.py
-msgid "donate"
-msgstr "quyên góp"
-
-#: navsounds/globalPlugins/NavigationSounds/settings.py
+#: navsounds/globalPlugins/NavigationSounds/settings.py:403
 msgid "choose how you would like to donate"
 msgstr "chọn cách bạn muốn quyên góp"
 
-#: navsounds/globalPlugins/NavigationSounds/settings.py
+#: navsounds/globalPlugins/NavigationSounds/settings.py:423
 msgid "close"
 msgstr "đóng"
 
-#: navsounds/globalPlugins/NavigationSounds/settings.py
+#: navsounds/globalPlugins/NavigationSounds/__init__.py:515
+msgid "Disable navigation sounds"
+msgstr "Tắt âm thanh điều hướng"
+
+#: navsounds/globalPlugins/NavigationSounds/__init__.py:525
+msgid "Disable typing sounds"
+msgstr "Tắt âm thanh gõ"
+
+#: navsounds/globalPlugins/NavigationSounds/settings.py:411
 msgid "do not show this again"
 msgstr "không hiển thị lại thông báo này"
 
-#: navsounds/globalPlugins/NavigationSounds/settings.py
+#: navsounds/globalPlugins/NavigationSounds/settings.py:161
+msgid "donate"
+msgstr "quyên góp"
+
+#: navsounds/globalPlugins/NavigationSounds/settings.py:416
 msgid "donate with InstaPay Egypt"
 msgstr "quyên góp bằng InstaPay Ai Cập"
 
-#: navsounds/globalPlugins/NavigationSounds/settings.py
+#: navsounds/globalPlugins/NavigationSounds/settings.py:414
 msgid "donate with PayPal"
 msgstr "quyên góp bằng PayPal"
 
-#: navsounds/globalPlugins/NavigationSounds/settings.py
+#: navsounds/globalPlugins/NavigationSounds/__init__.py:519
+msgid "Enable navigation sounds"
+msgstr "Bật âm thanh điều hướng"
+
+#: navsounds/globalPlugins/NavigationSounds/settings.py:116
+msgid "enable typing sound in text boxes only"
+msgstr "chỉ bật âm thanh gõ trong hộp văn bản"
+
+#: navsounds/globalPlugins/NavigationSounds/__init__.py:527
+msgid "Enable typing sounds"
+msgstr "Bật âm thanh gõ"
+
+#: navsounds/globalPlugins/NavigationSounds/settings.py:150
 msgid "import sound theme..."
 msgstr "nhập chủ đề âm thanh..."
 
-#: navsounds/globalPlugins/NavigationSounds/settings.py
+#: navsounds/globalPlugins/NavigationSounds/settings.py:112
+msgid "keyboard typing sound"
+msgstr "âm thanh gõ bàn phím"
+
+#: navsounds/globalPlugins/NavigationSounds/settings.py:103
+msgid "mouse hover delay (ms)"
+msgstr "độ trễ khi di chuột (ms)"
+
+#: navsounds/globalPlugins/NavigationSounds/__init__.py:146
+#: navsounds/globalPlugins/NavigationSounds/settings.py:74
+#: navsounds/globalPlugins/NavigationSounds/settings.py:96
+msgid "navigation sounds"
+msgstr "âm thanh điều hướng"
+
+#: navsounds/globalPlugins/NavigationSounds/settings.py:251
 msgid "navigation sounds (roles and states)"
 msgstr "âm thanh điều hướng (vai trò và trạng thái)"
 
-#: navsounds/globalPlugins/NavigationSounds/theme_import.py
+#: navsounds/globalPlugins/NavigationSounds/theme_import.py:335
 msgid "no free name was found for the imported theme"
 msgstr "không tìm thấy tên trống nào cho chủ đề đã nhập"
 
-#: navsounds/globalPlugins/NavigationSounds/settings.py
+#: navsounds/globalPlugins/NavigationSounds/settings.py:157
 msgid "open bundled sounds folder"
 msgstr "mở thư mục âm thanh đi kèm"
 
-#: navsounds/globalPlugins/NavigationSounds/settings.py
+#: navsounds/globalPlugins/NavigationSounds/settings.py:215
 msgid "open sound theme archive"
 msgstr "mở tệp lưu trữ chủ đề âm thanh"
 
-#: navsounds/globalPlugins/NavigationSounds/settings.py
+#: navsounds/globalPlugins/NavigationSounds/settings.py:148
 msgid "open theme store"
 msgstr "mở cửa hàng chủ đề"
 
-#: navsounds/globalPlugins/NavigationSounds/settings.py
+#: navsounds/globalPlugins/NavigationSounds/settings.py:155
 msgid "open themes folder"
 msgstr "mở thư mục chủ đề"
 
-#: navsounds/globalPlugins/NavigationSounds/settings.py
+#: navsounds/globalPlugins/NavigationSounds/settings.py:131
+msgid "play navigation sounds during arrow key navigation"
+msgstr "phát âm thanh điều hướng trong khi điều hướng bằng phím mũi tên"
+
+#: navsounds/globalPlugins/NavigationSounds/settings.py:99
+msgid "play sounds on mouse hover"
+msgstr "phát âm thanh khi di chuột"
+
+#: navsounds/globalPlugins/NavigationSounds/__init__.py:532
+msgid ""
+"Pressing it once toggles the object sounds on and off, and pressing it twice "
+"toggles the typing sounds."
+msgstr ""
+"Nhấn một lần để chuyển đổi giữa bật và tắt âm thanh của đối tượng, nhấn hai "
+"lần để chuyển đổi giữa bật và tắt âm thanh gõ."
+
+#: navsounds/globalPlugins/NavigationSounds/settings.py:90
+msgid "say element roles"
+msgstr "nói vai trò của phần tử"
+
+#: navsounds/globalPlugins/NavigationSounds/settings.py:93
+msgid "say element states"
+msgstr "nói trạng thái phần tử"
+
+#: navsounds/globalPlugins/NavigationSounds/settings.py:85
+msgid "select sound"
+msgstr "chọn âm thanh"
+
+#: navsounds/globalPlugins/NavigationSounds/settings.py:119
+msgid "select typing sound"
+msgstr "chọn âm thanh gõ"
+
+#: navsounds/globalPlugins/NavigationSounds/settings.py:395
 msgid "support navSounds development"
 msgstr "hỗ trợ phát triển navSounds"
 
-#: navsounds/globalPlugins/NavigationSounds/theme_import.py
+#: navsounds/globalPlugins/NavigationSounds/theme_import.py:237
 msgid "the archive contains an absolute path"
 msgstr "tệp lưu trữ chứa một đường dẫn tuyệt đối"
 
-#: navsounds/globalPlugins/NavigationSounds/theme_import.py
+#: navsounds/globalPlugins/NavigationSounds/theme_import.py:240
 msgid "the archive contains an unsafe path"
 msgstr "tệp lưu trữ chứa một đường dẫn không an toàn"
 
-#: navsounds/globalPlugins/NavigationSounds/theme_import.py
+#: navsounds/globalPlugins/NavigationSounds/theme_import.py:158
 msgid "the archive contains no readable sound files"
 msgstr "tệp lưu trữ không chứa tệp âm thanh nào có thể đọc được"
 
-#: navsounds/globalPlugins/NavigationSounds/theme_import.py
+#: navsounds/globalPlugins/NavigationSounds/theme_import.py:143
 msgid "the archive contains no sound files"
 msgstr "tệp lưu trữ không chứa tệp âm thanh nào"
 
-#: navsounds/globalPlugins/NavigationSounds/theme_import.py
+#: navsounds/globalPlugins/NavigationSounds/theme_import.py:197
 msgid "the archive contains too many items"
 msgstr "tệp lưu trữ chứa quá nhiều mục"
 
-#: navsounds/globalPlugins/NavigationSounds/theme_import.py
+#: navsounds/globalPlugins/NavigationSounds/theme_import.py:118
+#: navsounds/globalPlugins/NavigationSounds/theme_import.py:214
 msgid "the archive could not be read: {}"
 msgstr "không thể đọc tệp lưu trữ: {}"
 
-#: navsounds/globalPlugins/NavigationSounds/theme_import.py
+#: navsounds/globalPlugins/NavigationSounds/theme_import.py:256
 msgid "the archive is too large to import"
 msgstr "tệp lưu trữ quá lớn để nhập"
 
-#: navsounds/globalPlugins/NavigationSounds/settings.py
+#: navsounds/globalPlugins/NavigationSounds/settings.py:200
 msgid "the bundled sounds folder could not be opened"
 msgstr "không thể mở thư mục âm thanh đi kèm"
 
-#: navsounds/globalPlugins/NavigationSounds/settings.py
+#: navsounds/globalPlugins/NavigationSounds/settings.py:202
 msgid "the bundled sounds folder is opened"
 msgstr "thư mục âm thanh đi kèm đã được mở"
 
-#: navsounds/globalPlugins/NavigationSounds/settings.py
+#: navsounds/globalPlugins/NavigationSounds/settings.py:453
 msgid "the donation page could not be opened"
 msgstr "không thể mở trang quyên góp"
 
-#: navsounds/globalPlugins/NavigationSounds/settings.py
+#: navsounds/globalPlugins/NavigationSounds/settings.py:455
 msgid "the donation page is opened in your web browser"
 msgstr "trang quyên góp đã được mở trong trình duyệt web của bạn"
 
-#: navsounds/globalPlugins/NavigationSounds/theme_import.py
+#: navsounds/globalPlugins/NavigationSounds/theme_import.py:139
 msgid "the selected archive does not exist"
 msgstr "tệp lưu trữ đã chọn không tồn tại"
 
-#: navsounds/globalPlugins/NavigationSounds/settings.py
+#: navsounds/globalPlugins/NavigationSounds/settings.py:235
 msgid "the theme could not be imported: {}"
 msgstr "không thể nhập chủ đề: {}"
 
-#: navsounds/globalPlugins/NavigationSounds/theme_import.py
+#: navsounds/globalPlugins/NavigationSounds/theme_import.py:179
 msgid "the theme could not be installed: {}"
 msgstr "không thể cài đặt chủ đề: {}"
 
-#: navsounds/globalPlugins/NavigationSounds/settings.py
+#: navsounds/globalPlugins/NavigationSounds/settings.py:210
 msgid "the theme store could not be opened, visit {}"
 msgstr "không thể mở cửa hàng chủ đề, hãy truy cập {}"
 
-#: navsounds/globalPlugins/NavigationSounds/settings.py
+#: navsounds/globalPlugins/NavigationSounds/settings.py:208
 msgid "the theme store is opened in your web browser"
 msgstr "cửa hàng chủ đề đã được mở trong trình duyệt web của bạn"
 
-#: navsounds/globalPlugins/NavigationSounds/settings.py
+#: navsounds/globalPlugins/NavigationSounds/settings.py:190
 msgid "the themes folder could not be opened"
 msgstr "không thể mở thư mục chủ đề"
 
-#: navsounds/globalPlugins/NavigationSounds/settings.py
+#: navsounds/globalPlugins/NavigationSounds/settings.py:192
 msgid "the themes folder is opened, your imported themes are inside it"
 msgstr "thư mục chủ đề đã được mở, các chủ đề bạn đã nhập nằm bên trong"
 
-#: navsounds/globalPlugins/NavigationSounds/theme_import.py
+#: navsounds/globalPlugins/NavigationSounds/theme_import.py:149
 msgid "the user themes folder could not be created: {}"
 msgstr "không thể tạo thư mục chủ đề của người dùng: {}"
 
-#: navsounds/globalPlugins/NavigationSounds/settings.py
+#: navsounds/globalPlugins/NavigationSounds/settings.py:239
 msgid "theme '{}' was imported with {} sound files"
 msgstr "đã nhập chủ đề '{}' với {} tệp âm thanh"
 
-#: navsounds/globalPlugins/NavigationSounds/settings.py
+#: navsounds/globalPlugins/NavigationSounds/settings.py:216
 msgid "theme archives"
 msgstr "tệp lưu trữ chủ đề"
 
-#: navsounds/globalPlugins/NavigationSounds/settings.py
+#: navsounds/globalPlugins/NavigationSounds/settings.py:252
+#: navsounds/globalPlugins/NavigationSounds/settings.py:257
 msgid "theme type"
 msgstr "loại chủ đề"
 
-#: navsounds/globalPlugins/NavigationSounds/settings.py
+#: navsounds/globalPlugins/NavigationSounds/settings.py:251
 msgid "typing sounds (keyboard)"
 msgstr "âm thanh gõ (bàn phím)"
 
-#: navsounds/globalPlugins/NavigationSounds/settings.py
+#: navsounds/globalPlugins/NavigationSounds/settings.py:135
+msgid "volume"
+msgstr "âm lượng"
+
+#: navsounds/globalPlugins/NavigationSounds/settings.py:254
 msgid "which sounds does '{}' contain?"
 msgstr "'{}' chứa những âm thanh nào?"
 
-#: navsounds/globalPlugins/NavigationSounds/settings.py
+#: navsounds/globalPlugins/NavigationSounds/settings.py:241
 msgid "{} unusable file was skipped."
 msgstr "đã bỏ qua {} tệp không dùng được."
 
-#: navsounds/globalPlugins/NavigationSounds/settings.py
+#: navsounds/globalPlugins/NavigationSounds/settings.py:241
 msgid "{} {}"
 msgstr "{} {}"

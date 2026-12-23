@@ -530,8 +530,7 @@ class GlobalPlugin(globalPluginHandler.GlobalPlugin):
 		self.role_section["cfgSounds"] = self.cfg_sounds
 
 	script_toggle.__doc__ = _(
-		"Pressing it once toggles between on and off object sounds, "
-		"and Pressing twice  it toggles between on and off typing sounds."
+		"Pressing it once toggles the object sounds on and off, and pressing it twice toggles the typing sounds."
 	)
 
 	def terminate(self) -> None:

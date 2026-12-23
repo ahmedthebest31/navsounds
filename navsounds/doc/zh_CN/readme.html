@@ -6,23 +6,64 @@
     <title>navSounds - 帮助</title>
 </head>
 <body>
-    <h1>nav Sounds 导航音效</h1>
-    <p>这是一个为 NVDA 屏幕阅读器提供导航音效和键盘打字音效的插件。当您与不同角色的元素交互时，可以听到不同的声音。它也可以在您输入时播放不同的键盘声音。所有功能都可以自定义。</p>
 
-    <h2>关于</h2>
-    <p>此插件的设计灵感来自于 Tyler Spivey 开发但已停止维护的“objsounds”插件。由于该插件长期未更新，我决定创建此插件，在跟进 NVDA 屏幕阅读器变化的同时继续提供类似功能。</p>
-    <p>
-        作者：Ahmed Samy（AhmedTheBest）<br>
-        电子邮件：ahmedthebest31@gmail.com<br>
-        贡献者：mesteranas
-    </p>
-    <p>
-        <a href="https://github.com/ahmedthebest31/navsounds">GitHub</a><br>
-        <a href="https://www.paypal.me/ahmedthebest31">捐赠</a>
-    </p>
-    <p>您可以使用快捷键 <code>NVDA+Alt+N</code> 在启用和禁用对象音效及键盘打字音效之间轻松切换。您也可以在 NVDA 菜单的“选项”→“按键与手势”→“导航音效”中自定义此快捷键。</p>
-    <p>在设置页面中，您可以选择不同的导航声音包和键盘打字音效，并配置其他选项。插件内置了一系列声音包和键盘打字音效，您也可以创建并添加自己的声音包。</p>
-    <p>欢迎为本项目做出贡献！如果您发现问题、有改进建议或希望以其他方式提供帮助，请随时提交 Issue 或 Pull Request。</p>
-    <p>特别感谢 <a href="https://github.com/mesteranas/">mesteranas</a> 为此插件的开发做出的精彩贡献。</p>
+<h1 id="navsounds">navSounds</h1>
+<p>navSounds 是一款 NVDA 插件，在浏览和打字时播放声音：每落到一种元素上都有不同的声音，每次按键都有键盘声。两者都可以更改。</p>
+<h2 id="about">关于插件</h2>
+<p>这个想法来自 Tyler Spivey 已停止维护的 "objsounds" 插件。它很久没有更新，所以本插件延续了这个想法，并跟随 NVDA 的变化。</p>
+<p>由 Ahmed Samy（AhmedTheBest）制作，ahmedthebest31@gmail.com，mesteranas 参与贡献。</p>
+<ul>
+<li><a href="https://github.com/ahmedthebest31/navsounds">GitHub</a></li>
+<li><a href="https://www.paypal.me/ahmedthebest31">捐赠</a></li>
+</ul>
+<h2 id="features">功能</h2>
+<ul>
+<li>为落到的元素播放角色和状态对应的声音：按钮、链接、标题、复选框、列表项等。</li>
+<li>打字时的键盘声音，可自选声音包。</li>
+<li>设置页面，用于选择声音包、音量和其它选项。</li>
+<li>可以从 .zip 文件导入自己的声音包。</li>
+<li>更多声音包可从声音商店下载。</li>
+<li>适用于 NVDA 2019.3 及更高版本，运行于 Windows。</li>
+</ul>
+<h2 id="the-shortcut">快捷键</h2>
+<p>NVDA+alt+n 开关对象声音。按两次切换打字声音，对象声音保持不变。</p>
+<p>可以在 NVDA 菜单、首选项、输入手势、导航音效中指定其它按键。</p>
+<h2 id="settings">设置</h2>
+<p>NVDA 菜单、首选项、设置、导航音效。</p>
+<ul>
+<li>元素声音包和打字声音包，各有一个试听按钮。</li>
+<li>音量。</li>
+<li>是否在播放声音时朗读元素的角色和状态。</li>
+<li>鼠标悬停时的声音，以及播放前的等待时间。</li>
+<li>用方向键移动时是否播放导航声音。</li>
+<li>打字声音是否只限于文本框。</li>
+<li>打开商店、从 .zip 导入声音包、打开已导入的声音包文件夹或自带声音文件夹的按钮。</li>
+</ul>
+<h2 id="sound-packs">声音包</h2>
+<p>声音包是一个存放 wav 文件的文件夹：每种元素一个声音，或者一套键盘声音。插件自带若干声音包。</p>
+<ul>
+<li>想要更多，请打开<a href="https://ahmedthebest31.github.io/navsounds/store/">声音商店</a>下载，或按设置中的商店按钮。</li>
+<li>安装时，在设置中按"导入声音主题..."，选择下载的 .zip，说明其中是哪类声音，然后在列表中选择新的声音包并保存。</li>
+<li>导入的声音包保存在 NVDA 配置文件夹中，更新插件后仍然保留。</li>
+</ul>
+<h2 id="installation">安装</h2>
+<p>如果 NVDA 已安装在电脑上：</p>
+<ol>
+<li>从<a href="https://github.com/ahmedthebest31/navsounds/releases/">发布页面</a>下载最新版本。</li>
+<li>打开下载的文件并确认安装。</li>
+<li>NVDA 会自动重启，navSounds 即可使用。</li>
+</ol>
+<p>如果使用 NVDA 便携版：</p>
+<ol>
+<li>从<a href="https://github.com/ahmedthebest31/navsounds/releases/">发布页面</a>下载最新版本。</li>
+<li>打开 NVDA。</li>
+<li>NVDA 菜单、工具、管理插件。</li>
+<li>按"安装"并选择下载的文件。</li>
+<li>重启 NVDA。</li>
+</ol>
+<p>想了解新版本有哪些变化，请看 GitHub 上的发布页面，或 NVDA 在有插件更新时弹出的更新对话框中的"新增功能"部分。</p>
+<h2 id="contributing">参与</h2>
+<p>欢迎在 <a href="https://github.com/ahmedthebest31/navsounds">GitHub</a> 上报告问题、提出想法和提交拉取请求。特别感谢 <a href="https://github.com/mesteranas/">mesteranas</a> 对本插件的贡献。</p>
+
 </body>
 </html>

@@ -6,67 +6,86 @@
     <title>navSounds - help</title>
 </head>
 <body>
-    
-    <h1 id="nav-sounds">nav Sounds</h1>
-<p>This is an NVDA screen reader add-on that 
-providing navigation sounds and keyboard typing sounds. 
-You can hear different sounds based on the roles of the elements you interact with,
-Also allow you to play different keyboard sound as you type.
-with the ability to customize everything.</p>
+
+<h1 id="navsounds">navSounds</h1>
+<p>navSounds is an NVDA add-on that plays a sound as you move around and as you
+type: a different one for each kind of element you land on, and a keyboard sound
+for each key you press. Both are yours to change.</p>
 <h2 id="about">About</h2>
-<p>This add-on is inspired by the abandoned &quot;objsounds&quot; add-on created by Tyler Spivey. Since that add-on hasn&#39;t been updated for a long time, I decided to create this add-on to continue providing similar functionality while keeping up with the changes in the NVDA screen reader.</p>
+<p>The add-on was inspired by the abandoned "objsounds" add-on by Tyler Spivey.
+That one had not been updated for a long time, so this one carries the idea
+forward and keeps up with NVDA.</p>
+<p>Created by Ahmed Samy (AhmedTheBest), ahmedthebest31@gmail.com, with
+contributions from mesteranas.</p>
+<ul>
+<li><a href="https://github.com/ahmedthebest31/navsounds">GitHub</a></li>
+<li><a href="https://www.paypal.me/ahmedthebest31">Donation</a></li>
+</ul>
 <h2 id="features">Features</h2>
 <ul>
-<li><p>Provides navigation sounds based on different roles.</p>
-</li>
-<li><p>Toggle Functionality: Easily switch between enabling and disabling object sounds and toggling object type reading with a simple keyboard gesture.</p>
-</li>
-<li><p>Play a different keyboard sounds as you type</p>
-</li>
-<li><p>Customization: Access a settings page where you can choose from various navigation sound packages / keyboard typing sound effects and configure additional options.</p>
-</li>
-<li><p>Expandable:  includes a selection of sound packages / typing keyboard sound effects, and you can even create and add your custom packages.</p>
-</li>
-<li><p>Compmpatibility: Designed to seamlessly work with modern NVDA versions, starting from 2019.3 and later.</p>
-</li>
+<li>A sound for the role and state of the element you land on: buttons, links,
+  headings, checkboxes, list items and the rest.</li>
+<li>Keyboard sounds while you type, with a choice of packs.</li>
+<li>A settings page for the sound packs, the volume and the extra options.</li>
+<li>Your own packs can be imported from a .zip file.</li>
+<li>More packs can be downloaded from the sound store.</li>
+<li>Runs on NVDA 2019.3 and newer, on Windows.</li>
+</ul>
+<h2 id="the-shortcut">The shortcut</h2>
+<p>NVDA+alt+n switches the object sounds on and off. Pressing it twice switches the
+typing sounds, and leaves the object sounds as they were.</p>
+<p>You can give it a different key, or add another, in NVDA menu, Preferences, Input
+gestures, Navigation Sounds.</p>
+<h2 id="settings">Settings</h2>
+<p>NVDA menu, Preferences, Settings, Navigation Sounds.</p>
+<ul>
+<li>The sound pack for elements, and the pack for typing, each with a button that
+  plays it.</li>
+<li>The volume.</li>
+<li>Whether the role and the state of an element are spoken along with its sound.</li>
+<li>Sounds on mouse hover, and how long to wait before one plays.</li>
+<li>Whether navigation sounds play while you move with the arrow keys.</li>
+<li>Whether typing sounds are limited to text fields.</li>
+<li>Buttons to open the store, import a pack from a .zip file, and open the folder
+  of packs you have imported or the folder of sounds that come with the add-on.</li>
+</ul>
+<h2 id="sound-packs">Sound packs</h2>
+<p>A pack is a folder of wav files: one sound for each kind of element, or a set of
+keyboard sounds. The add-on ships with several.</p>
+<ul>
+<li>To get more, open the <a href="https://ahmedthebest31.github.io/navsounds/store/">sound store</a>
+  and download a pack, or press the store button in the settings.</li>
+<li>To install one, press "import sound theme..." in the settings, choose the .zip
+  you downloaded, say which kind of sounds it holds, then pick the new pack in
+  the list and save.</li>
+<li>An imported pack is kept in your NVDA configuration folder, so it stays where
+  it is when the add-on is updated.</li>
 </ul>
 <h2 id="installation">Installation</h2>
-<p>For NVDA Installed Versions:</p>
+<p>If NVDA is installed on your machine:</p>
 <ol>
-<li>Download the latest release from the <a href="https://github.com/ahmedthebest31/navsounds/releases/">Releases</a> section.</li>
-<li>Double-click the downloaded add-on file and confirm the installation by clicking &quot;OK.&quot;</li>
-<li>NVDA will automatically restart, and you&#39;re ready to use NavigationSounds.</li>
+<li>Download the latest release from the
+   <a href="https://github.com/ahmedthebest31/navsounds/releases/">Releases</a> page.</li>
+<li>Open the downloaded add-on file and confirm the installation.</li>
+<li>NVDA restarts by itself and navSounds is ready.</li>
 </ol>
-<p>For NVDA Portable Installation:</p>
+<p>If you run NVDA from a portable copy:</p>
 <ol>
-<li>Download the latest release from the <a href="https://github.com/ahmedthebest31/navsounds/releases">Releases</a> section.</li>
-<li>Open your NVDA screen reader.</li>
-<li>Navigate to the NVDA menu: Tools -&gt; Manage add-ons.</li>
-<li>Click the &quot;Install&quot; button and select the downloaded add-on file.</li>
-<li>Restart NVDA to activate NavigationSounds.</li>
+<li>Download the latest release from the
+   <a href="https://github.com/ahmedthebest31/navsounds/releases/">Releases</a> page.</li>
+<li>Open NVDA.</li>
+<li>NVDA menu, Tools, Manage add-ons.</li>
+<li>Press Install and choose the file you downloaded.</li>
+<li>Restart NVDA.</li>
 </ol>
-<h2 id="usage">Usage</h2>
-<ul>
-<li>The navigation sounds will play based on the roles of objects as you interact with NVDA.</li>
-<li>Keyboard typing setting that will allow you to play a different keyboard sound as you type with NVDA, you can  choose to play it in any time you press a button or while you focus on a text box. </li>
-<li>use the keybord shortcut (NVDA+alt+n)  Pressing it once toggles between on and off object sounds, and Pressing twice  it toggles between reading and disabling object types </li>
-<li>You can customize the keyboard shortcut as you prefer<br>open nvda menue Preferences  subMenu / Input gestures
- navigation sounds</li>
-</ul>
+<p>To read about a new version, open the
+<a href="https://github.com/ahmedthebest31/navsounds/releases/">Releases</a> page on GitHub,
+or the "what's new" section of the update dialog NVDA shows when an add-on
+update is waiting.</p>
 <h2 id="contributing">Contributing</h2>
-<p>Contributions to this project are welcome! If you find a bug, have an idea for an improvement, or want to contribute in any other way, please feel free to open an issue or submit a pull request.</p>
-<p>Special thanks to  <a href="https://github.com/mesteranas/">mesteranas</a> for his wonderful Contributions in developing this add-on with me.</p>
+<p>Bugs, ideas and pull requests are welcome on
+<a href="https://github.com/ahmedthebest31/navsounds">GitHub</a>. Special thanks to
+<a href="https://github.com/mesteranas/">mesteranas</a> for his work on this add-on.</p>
 
-
-    <h2 id="what-is-new-in-2-3-0">What is new in 2.3.0</h2>
-    <ul>
-      <li>Sound themes can now be imported from a local .zip file. Open NVDA menu, Preferences, Settings, Navigation Sounds, then press "import sound theme...".</li>
-      <li>A sound store is available online at https://ahmedthebest31.github.io/navsounds/store/ with previews and downloads. Imported packs are stored in your NVDA configuration folder and survive add-on updates.</li>
-      <li>A donation reminder appears once after install or update. You can donate via PayPal or InstaPay Egypt, or disable the reminder permanently.</li>
-      <li>Duplicate navigation sounds in Electron and Chromium apps are suppressed.</li>
-      <li>Audio is converted to stereo, 16-bit, 48000 Hz at load time, using a single audio stream.</li>
-      <li>Mouse hover delay default lowered to 50 ms.</li>
-      <li>New "open themes folder" and "open bundled sounds folder" buttons in settings.</li>
-    </ul>
 </body>
 </html>

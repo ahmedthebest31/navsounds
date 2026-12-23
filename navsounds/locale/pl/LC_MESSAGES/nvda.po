@@ -1,0 +1,39 @@
+# navSounds translations.
+# Language: pl
+msgid ""
+msgstr ""
+"Project-Id-Version: navSounds\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: pl\n"
+
+#: navsounds/globalPlugins/NavigationSounds/__init__.py:515
+msgid "Disable navigation sounds"
+msgstr "Wyłącz dźwięki nawigacji"
+
+#: navsounds/globalPlugins/NavigationSounds/__init__.py:519
+msgid "Enable navigation sounds"
+msgstr "Włącz dźwięki nawigacji"
+
+#: navsounds/globalPlugins/NavigationSounds/settings.py:116
+msgid "enable typing sound in text boxes only"
+msgstr "włącz dźwięk pisania tylko w polach tekstowych"
+
+#: navsounds/globalPlugins/NavigationSounds/settings.py:112
+msgid "keyboard typing sound"
+msgstr "dźwięk pisania na klawiaturze"
+
+#: navsounds/globalPlugins/NavigationSounds/__init__.py:146
+#: navsounds/globalPlugins/NavigationSounds/settings.py:74
+#: navsounds/globalPlugins/NavigationSounds/settings.py:96
+msgid "navigation sounds"
+msgstr "dźwięki nawigacji"
+
+#: navsounds/globalPlugins/NavigationSounds/settings.py:85
+msgid "select sound"
+msgstr "wybierz dźwięk"
+
+#: navsounds/globalPlugins/NavigationSounds/settings.py:119
+msgid "select typing sound"
+msgstr "wybierz dźwięk pisania"

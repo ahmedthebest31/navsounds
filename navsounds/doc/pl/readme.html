@@ -1,61 +1,69 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pl">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>navSounds - help</title>
+    <title>navSounds - Pomoc</title>
 </head>
 <body>
-    
-    <h1 id="nav-sounds">nav Sounds</h1>
-<p>This is an NVDA screen reader add-on that 
-providing navigation sounds and keyboard typing sounds. 
-You can hear different sounds based on the roles of the elements you interact with,
-Also allow you to play different keyboard sound as you type.
-with the ability to customize everything.</p>
-<h2 id="about">About</h2>
-<p>This add-on is inspired by the abandoned &quot;objsounds&quot; add-on created by Tyler Spivey. Since that add-on hasn&#39;t been updated for a long time, I decided to create this add-on to continue providing similar functionality while keeping up with the changes in the NVDA screen reader.</p>
-<h2 id="features">Features</h2>
+
+<h1 id="navsounds">navSounds</h1>
+<p>navSounds to dodatek do NVDA, który odtwarza dźwięk podczas poruszania się i podczas pisania: inny dla każdego rodzaju elementu, na którym się zatrzymasz, i dźwięk klawiatury dla każdego klawisza. Oba można zmienić.</p>
+<h2 id="about">O dodatku</h2>
+<p>Pomysł pochodzi z porzuconego dodatku "objsounds" autorstwa Tylera Spiveya. Nie był aktualizowany od dawna, więc ten dodatek kontynuuje pomysł i nadąża za zmianami w NVDA.</p>
+<p>Autor: Ahmed Samy (AhmedTheBest), ahmedthebest31@gmail.com, ze wsparciem mesteranasa.</p>
 <ul>
-<li><p>Provides navigation sounds based on different roles.</p>
-</li>
-<li><p>Toggle Functionality: Easily switch between enabling and disabling object sounds and toggling object type reading with a simple keyboard gesture.</p>
-</li>
-<li><p>Play a different keyboard sounds as you type</p>
-</li>
-<li><p>Customization: Access a settings page where you can choose from various navigation sound packages / keyboard typing sound effects and configure additional options.</p>
-</li>
-<li><p>Expandable:  includes a selection of sound packages / typing keyboard sound effects, and you can even create and add your custom packages.</p>
-</li>
-<li><p>Compmpatibility: Designed to seamlessly work with modern NVDA versions, starting from 2019.3 and later.</p>
-</li>
+<li><a href="https://github.com/ahmedthebest31/navsounds">GitHub</a></li>
+<li><a href="https://www.paypal.me/ahmedthebest31">Wsparcie finansowe</a></li>
 </ul>
-<h2 id="installation">Installation</h2>
-<p>For NVDA Installed Versions:</p>
-<ol>
-<li>Download the latest release from the <a href="https://github.com/ahmedthebest31/navsounds/releases/">Releases</a> section.</li>
-<li>Double-click the downloaded add-on file and confirm the installation by clicking &quot;OK.&quot;</li>
-<li>NVDA will automatically restart, and you&#39;re ready to use NavigationSounds.</li>
-</ol>
-<p>For NVDA Portable Installation:</p>
-<ol>
-<li>Download the latest release from the <a href="https://github.com/ahmedthebest31/navsounds/releases">Releases</a> section.</li>
-<li>Open your NVDA screen reader.</li>
-<li>Navigate to the NVDA menu: Tools -&gt; Manage add-ons.</li>
-<li>Click the &quot;Install&quot; button and select the downloaded add-on file.</li>
-<li>Restart NVDA to activate NavigationSounds.</li>
-</ol>
-<h2 id="usage">Usage</h2>
+<h2 id="features">Funkcje</h2>
 <ul>
-<li>The navigation sounds will play based on the roles of objects as you interact with NVDA.</li>
-<li>Keyboard typing setting that will allow you to play a different keyboard sound as you type with NVDA, you can  choose to play it in any time you press a button or while you focus on a text box. </li>
-<li>use the keybord shortcut (NVDA+alt+n)  Pressing it once toggles between on and off object sounds, and Pressing twice  it toggles between reading and disabling object types </li>
-<li>You can customize the keyboard shortcut as you prefer<br>open nvda menue Preferences  subMenu / Input gestures
- navigation sounds</li>
+<li>Dźwięk roli i stanu elementu, na którym się zatrzymasz: przycisków, linków, nagłówków, pól wyboru, pozycji list i innych.</li>
+<li>Dźwięki klawiatury podczas pisania, z wybranym zestawem.</li>
+<li>Strona ustawień dla zestawów dźwięków, głośności i pozostałych opcji.</li>
+<li>Własne zestawy można zaimportować z pliku .zip.</li>
+<li>Więcej zestawów można pobrać ze sklepu z dźwiękami.</li>
+<li>Działa od NVDA 2019.3, w Windows.</li>
 </ul>
-<h2 id="contributing">Contributing</h2>
-<p>Contributions to this project are welcome! If you find a bug, have an idea for an improvement, or want to contribute in any other way, please feel free to open an issue or submit a pull request.</p>
-<p>Special thanks to  <a href="https://github.com/mesteranas/">mesteranas</a> for his wonderful Contributions in developing this add-on with me.</p>
+<h2 id="the-shortcut">Skrót</h2>
+<p>NVDA+alt+n włącza i wyłącza dźwięki obiektów. Dwukrotne naciśnięcie zmienia dźwięki pisania, a dźwięki obiektów zostawia bez zmian.</p>
+<p>Inny klawisz można przypisać w menu NVDA, Preferencje, Zdarzenia wejścia, dźwięki nawigacji.</p>
+<h2 id="settings">Ustawienia</h2>
+<p>W menu NVDA, Preferencje, Ustawienia, dźwięki nawigacji.</p>
+<ul>
+<li>Zestaw dźwięków dla elementów i zestaw dla pisania, każdy z przyciskiem do odsłuchania.</li>
+<li>Głośność.</li>
+<li>Czy rola i stan elementu są wypowiadane razem z dźwiękiem.</li>
+<li>Dźwięki przy najechaniu myszą i czas oczekiwania przed ich odtworzeniem.</li>
+<li>Czy dźwięki nawigacji grają także przy poruszaniu się strzałkami.</li>
+<li>Czy dźwięki pisania dotyczą tylko pól tekstowych.</li>
+<li>Przyciski otwierające sklep, importujące zestaw z pliku .zip i otwierające folder zestawów własnych albo folder dźwięków dołączonych.</li>
+</ul>
+<h2 id="sound-packs">Zestawy dźwięków</h2>
+<p>Zestaw to folder plików wav: jeden dźwięk dla każdego rodzaju elementu albo komplet dźwięków klawiatury. Dodatek zawiera kilka zestawów.</p>
+<ul>
+<li>Po więcej zajrzyj do <a href="https://ahmedthebest31.github.io/navsounds/store/">sklepu z dźwiękami</a> albo naciśnij przycisk sklepu w ustawieniach.</li>
+<li>Aby go zainstalować, naciśnij "importuj temat dźwiękowy..." w ustawieniach, wybierz pobrany plik .zip, wskaż rodzaj dźwięków, a potem wybierz nowy zestaw na liście i zapisz.</li>
+<li>Zaimportowany zestaw leży w folderze konfiguracji NVDA, więc zostaje po aktualizacji dodatku.</li>
+</ul>
+<h2 id="installation">Instalacja</h2>
+<p>Jeśli NVDA jest zainstalowany na komputerze:</p>
+<ol>
+<li>Pobierz najnowszą wersję ze strony <a href="https://github.com/ahmedthebest31/navsounds/releases/">wydań</a>.</li>
+<li>Otwórz pobrany plik i potwierdź instalację.</li>
+<li>NVDA sam się uruchomi ponownie i navSounds jest gotowy.</li>
+</ol>
+<p>Jeśli używasz wersji przenośnej NVDA:</p>
+<ol>
+<li>Pobierz najnowszą wersję ze strony <a href="https://github.com/ahmedthebest31/navsounds/releases/">wydań</a>.</li>
+<li>Otwórz NVDA.</li>
+<li>Menu NVDA, Narzędzia, Zarządzaj dodatkami.</li>
+<li>Naciśnij Zainstaluj i wybierz pobrany plik.</li>
+<li>Uruchom NVDA ponownie.</li>
+</ol>
+<p>Co zmienia nowa wersja, opisuje strona wydań na GitHubie oraz sekcja "Nowości" w oknie aktualizacji, które NVDA pokazuje, gdy czeka aktualizacja dodatku.</p>
+<h2 id="contributing">Współtworzenie</h2>
+<p>Błędy, pomysły i propozycje zmian są mile widziane na <a href="https://github.com/ahmedthebest31/navsounds">GitHubie</a>. Szczególne podziękowania dla <a href="https://github.com/mesteranas/">mesteranasa</a> za pracę nad tym dodatkiem.</p>
 
 </body>
 </html>
