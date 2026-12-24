@@ -5,27 +5,21 @@
 [![License: GPL v2](https://img.shields.io/badge/License-GPL%20v2-blue.svg)](https://www.gnu.org/licenses/old-licenses/gpl-2.0.html)
 [![NVDA: 2019.3+](https://img.shields.io/badge/NVDA-2019.3%2B-brightgreen.svg)](https://www.nvaccess.org/download/)
 
-NVDA add-on that plays sounds when you move between elements and when you type. Different roles and states get different sounds, and you can swap the whole sound set.
+Navigation Sound Effects lets you scan a page or an app by ear. Every element plays a sound for its type and its state, so you know where you are in a fraction of a second instead of reading every word.
 
-## Why navsounds?
+A screen reader tells you what an element is by saying it. That is accurate, and it is slow: a dialog with twenty controls costs twenty sentences, and by the fifteenth you stop listening. A sound says the same thing at once. A button sounds like a button, a heading like a heading, a checked box like a checked box, an edit field like an edit field.
 
-A screen reader tells you what an element is by saying it. That is accurate, and it is slow: a dialog with twenty controls costs twenty sentences, and by the fifteenth you stop listening.
-
-A sound says the same thing in a fraction of a second. A button sounds like a button, a heading like a heading, a checked box like a checked box, an edit field like an edit field. You learn the shape of a window by ear instead of by counting words, and the one thing that is different is the one thing that sounds different.
+It is not only the type. You hear the state too: a checkbox that is checked, a control that is disabled, a link you have already visited. On YouTube, or in a page of search results, flick through the links and the ones you have opened before sound different, so you know where you have been without reading the titles again.
 
 What it changes in practice:
 
 - A list of forty items can be skimmed in seconds, because every item sounds like an item and the selected one sounds selected.
-- You can tell a checkbox from a button without waiting for the word.
+- You can tell a checkbox from a button without waiting for the word, and a disabled control from a working one.
 - Typing has a sound, so you hear a key register, and a different one when a field refuses it.
 - Hovering the mouse plays the same sounds, so you are just as fast with it.
-- The whole app gets faster to use, not just shorter to hear: you reach what you want in one sound instead of one sentence.
+- You can download the packs you want, for the element sounds or for the typing sounds, and every group can be switched off on its own.
 
-This add-on does not replace speech. NVDA says everything it always said; the sound arrives with it, so you can move quickly and still have the words when you need them.
-
-The add-on is very customizable. Every group has its own switch: roles, states, mouse hover, and the typing sound. And because the sound already tells you the type and the state, you can turn off the spoken role and state in the settings, so the same thing does not reach you twice.
-
-The sounds come from packs you can swap or make yourself.
+It does not replace speech. The screen reader says everything it always said; the sound arrives with it, so you can move quickly and still have the words when you need them.
 
 ## Features
 
