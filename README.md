@@ -1,11 +1,25 @@
 # Navigation Sounds
 
-[![Downloads](https://img.shields.io/github/downloads/ahmedthebest31/navsounds/total)](https://github.com/ahmedthebest31/navsounds/releases)
-[![CI](https://github.com/ahmedthebest31/navsounds/actions/workflows/build_addon.yml/badge.svg)](https://github.com/ahmedthebest31/navsounds/actions/workflows/build_addon.yml)
+[![downloads: 63k](https://img.shields.io/github/downloads/ahmedthebest31/navsounds/total)](https://github.com/ahmedthebest31/navsounds/releases)
+[![build: passing](https://github.com/ahmedthebest31/navsounds/actions/workflows/build_addon.yml/badge.svg)](https://github.com/ahmedthebest31/navsounds/actions/workflows/build_addon.yml)
 [![License: GPL v2](https://img.shields.io/badge/License-GPL%20v2-blue.svg)](https://www.gnu.org/licenses/old-licenses/gpl-2.0.html)
-[![NVDA Compatibility](https://img.shields.io/badge/NVDA-2019.3%2B-brightgreen.svg)](https://www.nvaccess.org/download/)
+[![NVDA: 2019.3+](https://img.shields.io/badge/NVDA-2019.3%2B-brightgreen.svg)](https://www.nvaccess.org/download/)
 
-NVDA add-on that plays sounds when you move between elements and when you type. Different roles and states get different sounds, and you can swap the whole sound set.
+Navigation Sound Effects lets you scan a page or an app by ear. Every element plays a sound for its type and its state, so you know where you are in a fraction of a second instead of reading every word.
+
+A screen reader tells you what an element is by saying it. That is accurate, and it is slow: a dialog with twenty controls costs twenty sentences, and by the fifteenth you stop listening. A sound says the same thing at once. A button sounds like a button, a heading like a heading, a checked box like a checked box, an edit field like an edit field.
+
+It is not only the type. You hear the state too: a checkbox that is checked, a control that is disabled, a link you have already visited. On YouTube, or in a page of search results, flick through the links and the ones you have opened before sound different, so you know where you have been without reading the titles again.
+
+What it changes in practice:
+
+- A list of forty items can be skimmed in seconds, because every item sounds like an item and the selected one sounds selected.
+- You can tell a checkbox from a button without waiting for the word, and a disabled control from a working one.
+- Typing has a sound, so you hear a key register, and a different one when a field refuses it.
+- Hovering the mouse plays the same sounds, so you are just as fast with it.
+- You can download the packs you want, for the element sounds or for the typing sounds, and every group can be switched off on its own.
+
+It does not replace speech. The screen reader says everything it always said; the sound arrives with it, so you can move quickly and still have the words when you need them.
 
 ## Features
 
