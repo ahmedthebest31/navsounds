@@ -88,9 +88,9 @@ msgid ""
 "fast, light and reliable on every device, including yours. If you like it, a "
 "small donation helps that work continue."
 msgstr ""
-"‏navSounds مجاني وسيبقى مجانيًا. بُذل جهد كبير ليبقى سريعًا وخفيفًا وموثوقًا "
-"على كل جهاز، بما في ذلك جهازك. إن أعجبتك الإضافة، فتبرّع صغير يساعد على "
-"استمرار هذا العمل."
+"‏navSounds إضافة مجانية، وستبقى مجانية دائمًا. بُذل جهد كبير لتبقى سريعة "
+"وخفيفة وموثوقة على كل جهاز، بما في ذلك جهازك. إن أعجبتك الإضافة، فتبرّع صغير "
+"يساعد على استمرار هذا العمل."
 
 #: navsounds/globalPlugins/NavigationSounds/theme_import.py:335
 msgid "no free name was found for the imported theme"
@@ -157,7 +157,7 @@ msgstr "يحتوي الأرشيف على مسار غير آمن"
 
 #: navsounds/globalPlugins/NavigationSounds/theme_import.py:158
 msgid "the archive contains no readable sound files"
-msgstr "لا يحتوي الأرشيف على ملفات صوتية قابلة للقراءة"
+msgstr "لا يحتوي الأرشيف على ملفات صوتية صالحة للاستخدام"
 
 #: navsounds/globalPlugins/NavigationSounds/theme_import.py:143
 msgid "the archive contains no sound files"
@@ -222,11 +222,11 @@ msgstr "تم فتح مجلد الحزم، وفيه الحزم التي استو�
 
 #: navsounds/globalPlugins/NavigationSounds/theme_import.py:149
 msgid "the user themes folder could not be created: {}"
-msgstr "تعذّر إنشاء مجلد الحزم: {}"
+msgstr "تعذّر إنشاء مجلد حزم المستخدم: {}"
 
 #: navsounds/globalPlugins/NavigationSounds/settings.py:239
 msgid "theme '{}' was imported with {} sound files"
-msgstr "تم استيراد الحزمة '{}' وفيها {} ملف صوتي"
+msgstr "تم استيراد الحزمة '{}'، وعدد ملفات الصوت فيها {}"
 
 #: navsounds/globalPlugins/NavigationSounds/settings.py:216
 msgid "theme archives"
@@ -251,7 +251,7 @@ msgstr "ما نوع الأصوات في '{}'؟"
 
 #: navsounds/globalPlugins/NavigationSounds/settings.py:241
 msgid "{} unusable file was skipped."
-msgstr "تم تخطي {} ملف غير صالح."
+msgstr "تم تخطي {} من ملفات الصوت غير الصالحة."
 
 #: navsounds/globalPlugins/NavigationSounds/settings.py:241
 msgid "{} {}"
